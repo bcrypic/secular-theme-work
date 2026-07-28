@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-07-25",
+  "current_phase": "selective_validation_with_capital_bifurcation",
+  "thesis_state": "selective_innovation_continuation_supported_but_breadth_unproven",
+  "continuation_or_resolution_question": "Will validated biology and scarce enabling capacity keep arriving fast enough that strategic buyers continue to pay up, while financing remains sufficient to carry the next evidence-rich cohort to proof?",
+  "validated_event_ids": [
+    "E0029",
+    "E0030",
+    "E0017",
+    "E0018",
+    "E0019",
+    "E0021",
+    "E0022",
+    "E0025",
+    "E0031",
+    "E0032",
+    "E0026",
+    "E0027",
+    "E0028"
+  ],
+  "warning_event_ids": [
+    "E0011",
+    "E0012",
+    "E0015",
+    "E0020",
+    "E0023",
+    "E0024"
+  ],
+  "contradictory_event_ids": [
+    "E0010",
+    "E0015",
+    "E0023"
+  ],
+  "what_is_fact": [
+    "The attempted 2024 recovery failed in a 33.0% drawdown before the selected breakout [E0010].",
+    "XBI confirmed a new 126-session high on 22 August 2025 and is up 68.2% since, outperforming SPY [E0017,E0028].",
+    "Multiple buyers paid $3.5-$10.6 billion for differentiated late-stage or approved biotech assets [E0014,E0019,E0021,E0025].",
+    "A $16.5 billion Catalent transaction showed that scarce manufacturing capacity can be monetized alongside drug assets [E0029].",
+    "FDA approved 46 novel drugs in 2025 after 50 in 2024 [E0008,E0022].",
+    "EY reported rising 2025 biotech revenue and financing alongside $99.7 billion of M&A, but later-stage VC concentration persisted [E0031].",
+    "US biotech venture financing rounds still contracted sharply in 2025 [E0023]."
+  ],
+  "what_is_inference": [
+    "The durable breakout required both lower expected financing costs and biotechnology-specific approval/M&A evidence.",
+    "The patent cliff is converting large-pharma pipeline replacement from an option into strategic urgency [E0032].",
+    "The current cycle is a selective rerating of validated biology and scarce enabling capacity, not an indiscriminate financing boom.",
+    "The 2024 fundamental ignition preceded\u2014and survived a failure before\u2014the durable 2025 XBI price breakout."
+  ],
+  "what_is_unproven": [
+    "That financing has reopened for the median preclinical and early-clinical company.",
+    "That acquired and newly launched products will generate adequate returns for buyers.",
+    "That FDA modernization will produce sustained, safe reductions in development time.",
+    "That current XBI valuation and relative performance can withstand higher rates or pricing compression."
+  ],
+  "next_validations": [
+    {
+      "condition": "Financing breadth",
+      "expected_date/release": "Quarterly 2026 venture, IPO and follow-on data",
+      "source": "BIO/NVCA/market data",
+      "interpretation": "More rounds and successful aftermarket performance would show the loop reaching beyond late-stage assets."
+    },
+    {
+      "condition": "Commercial conversion",
+      "expected_date/release": "Quarterly launches for newly approved products",
+      "source": "Issuer filings and calls",
+      "interpretation": "Revenue, gross margin and payer access must validate approval economics."
+    },
+    {
+      "condition": "M&A persistence",
+      "expected_date/release": "Ongoing transaction announcements and buyer disclosures",
+      "source": "Buyer filings",
+      "interpretation": "Multiple buyers and stages would confirm strategic scarcity rather than a few patent-cliff deals."
+    },
+    {
+      "condition": "Regulatory throughput",
+      "expected_date/release": "2026 approvals, PDUFA outcomes and review-time data",
+      "source": "FDA",
+      "interpretation": "Stable quality and faster cycles would validate TrialBlazer implementation."
+    }
+  ],
+  "counter_conditions": [
+    {
+      "observable": "Broad financing deterioration",
+      "threshold": "Another annual decline in rounds and disclosed value plus rising down-rounds/program closures",
+      "interpretation": "The next clinical cohort is being stranded."
+    },
+    {
+      "observable": "M&A conversion weakens",
+      "threshold": "Material fall in transaction count/premiums or buyer impairments",
+      "interpretation": "Strategic demand no longer supports asset values."
+    },
+    {
+      "observable": "Regulatory or safety break",
+      "threshold": "Widespread review delays, holds or high-value approval failures across multiple modalities",
+      "interpretation": "The clinical-to-approval engine is weakening."
+    },
+    {
+      "observable": "Price invalidation",
+      "threshold": "Sustained XBI break below the August 2025 breakout with negative relative performance and no operating revalidation",
+      "interpretation": "Macro beta and expectations have outrun fundamentals."
+    }
+  ],
+  "monitoring_calendar": [
+    {
+      "item": "FDA novel approvals and PDUFA decisions",
+      "timing": "Monthly / year-end"
+    },
+    {
+      "item": "Biotech venture, IPO and follow-on financing",
+      "timing": "Quarterly"
+    },
+    {
+      "item": "M&A, licensing and milestone terms",
+      "timing": "Event driven"
+    },
+    {
+      "item": "New-product revenue, gross margin and cash runway",
+      "timing": "Quarterly earnings"
+    },
+    {
+      "item": "MFN implementation and realized net-price evidence",
+      "timing": "Policy and company updates"
+    }
+  ],
+  "precedent": {
+    "case": "2012-2015 biotechnology upcycle",
+    "broken_relationship": "Inference: by 2015, financing breadth and valuation had outrun the scarcity of validated assets; drug-pricing scrutiny then reduced the terminal-value assumption supporting broad biotech beta [S0034,S0035,S0037].",
+    "live_analogue": "The live relationship is whether clinical proof, scarce capacity and patent-cliff buyer urgency can keep supporting asset values while capital remains selective.",
+    "similarities": [
+      "Both cycles began with pipeline-replacement demand, regulatory acceleration and reopening capital [S0032-S0034].",
+      "Both validated through high approval throughput and strategic M&A [S0034,S0037].",
+      "In both, drug-pricing policy can raise the discount rate on future commercial value [S0035]."
+    ],
+    "differences": [
+      "The current cycle has not shown the same indiscriminate IPO breadth; funding remains concentrated in later-stage and evidence-rich companies [E0023,E0031].",
+      "Current scarcity includes industrial bottlenecks such as fill-finish capacity, not only drug candidates [E0029].",
+      "XBI is a changing modified-equal-weight proxy; acquired winners leave the index and large-pharma buyers are absent."
+    ]
+  },
+  "what_would_change_conclusion": "Continuation would weaken materially if financing contracts for another cohort while M&A premiums fall and approval or launch conversion deteriorates. Conversely, broader successful issuance plus durable product revenue would upgrade the cycle from selective validation to a genuinely broad secular expansion."
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-07-24",
+  "current_phase": "validation_with_execution_and_expectations_stress",
+  "thesis_state": "continuation_supported_but_price_and_execution_warn",
+  "continuation_or_resolution_question": "Will multi-year defence commitments keep converting into funded equipment contracts, profitable backlog revenue and cash flow quickly enough to support expectations despite fiscal constraints and execution delays?",
+  "validated_event_ids": [
+    "E0003",
+    "E0005",
+    "E0006",
+    "E0008",
+    "E0009",
+    "E0011",
+    "E0012",
+    "E0013",
+    "E0015",
+    "E0016",
+    "E0017",
+    "E0018",
+    "E0023",
+    "E0024",
+    "E0025"
+  ],
+  "warning_event_ids": [
+    "E0010",
+    "E0019",
+    "E0020",
+    "E0021",
+    "E0022",
+    "E0027",
+    "E0032"
+  ],
+  "contradictory_event_ids": [
+    "E0010",
+    "E0021",
+    "E0022",
+    "E0032"
+  ],
+  "what_is_fact": [
+    "The index gained 423.5% from 24 February 2022 to 24 July 2026 versus 72.8% for ACWI, but is 22.7% below its March 2026 high.",
+    "EU defence spending reached \u20ac418bn in 2025 and is projected at \u20ac454bn in 2026; 2025 equipment procurement was \u20ac115bn.",
+    "NATO European Allies and Canada increased core defence spending nearly 20% in 2025.",
+    "Representative US, European and Asian constituents report expanding defence backlogs, revenue or earnings.",
+    "Execution problems are real: Lockheed recorded major program losses, Rheinmetall reported Q1 delays and negative operating FCF, and Germany cancelled F126."
+  ],
+  "what_is_inference": [
+    "The secular demand mechanism remains intact, but the market has moved from pricing budget intent to demanding profitable delivery.",
+    "The current drawdown is thesis stress rather than an end signal because buyer-side budgets and several operating indicators still strengthen.",
+    "Future returns should disperse more by program exposure, contract structure and production execution than in the first phase of the rally."
+  ],
+  "what_is_unproven": [
+    "Whether all NATO 5% plans will survive fiscal and political trade-offs through 2035.",
+    "Whether aggregate backlog growth will convert into free cash flow at returns sufficient for current expectations.",
+    "Whether collaborative procurement and standardization will remove fragmentation quickly enough to unlock capacity.",
+    "How much valuation compression versus earnings revision explains the current drawdown."
+  ],
+  "next_validations": [
+    {
+      "condition": "2026 company guidance and free-cash-flow delivery",
+      "expected_date/release": "Q2/H1 and FY2026 results through Q1 2027",
+      "source": "Constituent earnings",
+      "interpretation": "Revenue and margin beats with cash conversion support continuation; repeated delays weaken it."
+    },
+    {
+      "condition": "National 3.5% core-defence paths become appropriated equipment budgets",
+      "expected_date/release": "2027 budget cycles and annual NATO plans",
+      "source": "NATO and national budgets",
+      "interpretation": "Equipment-focused appropriations matter more than broad 5% classifications."
+    },
+    {
+      "condition": "Backlog replenishment stays above revenue",
+      "expected_date/release": "Quarterly/annual book-to-bill",
+      "source": "Company results",
+      "interpretation": "Sustained book-to-bill above 1x preserves duration."
+    },
+    {
+      "condition": "Collaborative procurement rises toward the 35% EDA benchmark",
+      "expected_date/release": "EDA Defence Data 2026-2027",
+      "source": "EDA",
+      "interpretation": "Higher collaboration reduces duplication and expands deliverable scale."
+    }
+  ],
+  "counter_conditions": [
+    {
+      "observable": "Aggregate book-to-bill below 1x and shrinking backlogs across multiple regions",
+      "threshold": "Two or more reporting periods",
+      "interpretation": "Demand is no longer replenishing delivered revenue."
+    },
+    {
+      "observable": "Guide cuts, margin compression and free-cash-flow misses across several primes",
+      "threshold": "At least two causal layers weaken together",
+      "interpretation": "Backlog is failing the return test."
+    },
+    {
+      "observable": "National budget paths flatten or shift away from equipment",
+      "threshold": "Real procurement decline across NATO Europe/Asia",
+      "interpretation": "Policy commitments are not durable demand."
+    },
+    {
+      "observable": "Major program cancellations are not replaced",
+      "threshold": "Broad rather than contractor-specific",
+      "interpretation": "Execution problems are reducing aggregate procurement."
+    }
+  ],
+  "monitoring_calendar": [
+    {
+      "release": "Constituent quarterly earnings",
+      "frequency": "quarterly",
+      "fields": "orders, book-to-bill, backlog definition, sales, segment margin, capex, working capital, FCF, charges"
+    },
+    {
+      "release": "NATO Defence Expenditure",
+      "frequency": "annual/update",
+      "fields": "core spending, equipment share, national paths"
+    },
+    {
+      "release": "EDA Defence Data",
+      "frequency": "annual",
+      "fields": "equipment procurement, R&D, collaborative procurement"
+    },
+    {
+      "release": "SIPRI Military Expenditure and Top 100",
+      "frequency": "annual lagged",
+      "fields": "regional real spending and arms revenue"
+    },
+    {
+      "release": "EU SAFE/Readiness implementation",
+      "frequency": "event-driven",
+      "fields": "loan take-up, awards, contracts, capacity milestones"
+    }
+  ],
+  "precedent": {
+    "case": "No completed precedent assigned; this live case is being built as a future baseline.",
+    "broken_relationship": "To be determined only after resolution.",
+    "live_analogue": "The operative relationship is budget commitments \u2192 funded contracts \u2192 backlog conversion \u2192 margin and cash returns.",
+    "similarities": [],
+    "differences": []
+  },
+  "what_would_change_conclusion": "A broad, multi-region combination of shrinking funded orders and worsening margin/cash conversion would move the case toward an end signal. Conversely, sustained book-to-bill above 1x, cash conversion and funded 3.5% equipment paths would reclassify the current drawdown as a risk reset."
+}

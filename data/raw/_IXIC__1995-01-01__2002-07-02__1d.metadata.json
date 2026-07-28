@@ -1,0 +1,13 @@
+{
+  "ticker": "^IXIC",
+  "requested_start": "1995-01-01",
+  "requested_end": "2002-07-02",
+  "interval": "1d",
+  "source": "yfinance",
+  "retrieved_at_utc": "2026-07-24T02:05:10.375901+00:00",
+  "actual_start": "1995-01-03",
+  "actual_end": "2002-07-01",
+  "row_count": 1888,
+  "return_price_column": "Adj Close",
+  "used_close_fallback": false
+}

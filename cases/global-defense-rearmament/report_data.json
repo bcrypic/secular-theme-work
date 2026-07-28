@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "title": "Global Defense Rearmament",
+  "subtitle": "From threat shock to funded procurement\u2014and now the execution test | 2014-2026",
+  "as_of": "2026-07-24",
+  "executive_thesis": "Russia's 2022 invasion transformed a weak, pre-existing burden-sharing framework into a global procurement and industrial-capacity cycle. National budgets, alliance targets, contracts and company results have repeatedly validated the demand impulse across Europe, North America and Asia.",
+  "current_judgment": "The secular mechanism is still intact, but the easy policy-repricing phase is over. A 22.7% unrecovered drawdown, revenue delays and program cancellations show that continuation now depends on converting record backlogs into on-time revenue, margins and cash flow\u2014not on announcing larger budgets.",
+  "snapshot": [
+    {
+      "label": "Breakout",
+      "value": "24 Feb. 2022"
+    },
+    {
+      "label": "Index return",
+      "value": "423.5%"
+    },
+    {
+      "label": "ACWI return",
+      "value": "72.8%"
+    },
+    {
+      "label": "Relative return",
+      "value": "203.0%"
+    },
+    {
+      "label": "Annualized Sharpe",
+      "value": "1.89"
+    },
+    {
+      "label": "Current drawdown",
+      "value": "-22.7%"
+    }
+  ],
+  "causal_spine": [
+    {
+      "event_id": "E0001",
+      "implication": "A budget benchmark existed, but lacked broad urgency and enforcement."
+    },
+    {
+      "event_id": "E0002",
+      "implication": "The invasion made defence shortfalls immediate and investable."
+    },
+    {
+      "event_id": "E0003",
+      "implication": "Germany attached fiscal capacity to the threat shock within three days."
+    },
+    {
+      "event_id": "E0005",
+      "implication": "Rapid Polish-Korean contracts proved demand could reach non-US suppliers."
+    },
+    {
+      "event_id": "E0008",
+      "implication": "The EU began funding capacity, not only transferring inventories."
+    },
+    {
+      "event_id": "E0013",
+      "implication": "Backlog, revenue and margin growth validated profitable conversion."
+    },
+    {
+      "event_id": "E0017",
+      "implication": "NATO's 5% commitment materially lengthened the demand horizon."
+    },
+    {
+      "event_id": "E0021",
+      "implication": "2026 delays shifted the proof from demand to execution and cash."
+    },
+    {
+      "event_id": "E0024",
+      "implication": "Current buyer data still support continuation despite the price warning."
+    }
+  ],
+  "mechanism_audit": [
+    {
+      "layer": "Enabler / threat",
+      "evidence": "2014 spending framework plus the 2022 invasion and NATO threat reclassification [E0001-E0004].",
+      "establishes": "Political mechanism and durable urgency.",
+      "does_not_establish": "Funded equipment demand or supplier returns."
+    },
+    {
+      "layer": "Observed demand",
+      "evidence": "Polish contracts, Japan's \u00a543tn plan, EU/NATO spending growth and equipment procurement [E0005-E0009,E0023-E0024].",
+      "establishes": "Broad, multi-year government demand.",
+      "does_not_establish": "Which suppliers win or contract economics."
+    },
+    {
+      "layer": "Commercial validation",
+      "evidence": "Backlogs expanded at Saab, BAE, Rheinmetall, Lockheed, RTX, GD and L3Harris [E0010-E0013,E0018-E0025].",
+      "establishes": "Demand reached selected companies.",
+      "does_not_establish": "Comparable backlog quality or margins across firms."
+    },
+    {
+      "layer": "Capital / supply response",
+      "evidence": "ASAP, SAFE and company capacity investment address ammunition and production bottlenecks [E0007-E0008,E0016].",
+      "establishes": "The system is investing to expand output.",
+      "does_not_establish": "Capacity will arrive on time or avoid future excess."
+    },
+    {
+      "layer": "Incremental return test",
+      "evidence": "Rheinmetall margins expanded, BAE generated cash and RTX raised guidance, but Lockheed losses and Rheinmetall working capital expose contract risk [E0010,E0012-E0013,E0021,E0025].",
+      "establishes": "Returns are positive but increasingly company-specific.",
+      "does_not_establish": "That current equity expectations are fully supported."
+    },
+    {
+      "layer": "Counter-condition",
+      "evidence": "Slower global spending growth, fiscal trade-offs, program cancellation, fragmentation and the 2026 drawdown [E0020-E0022,E0027,E0032].",
+      "establishes": "The trend faces an execution and political-duration test.",
+      "does_not_establish": "A secular end while budgets and orders still rise."
+    }
+  ],
+  "decision_card": {},
+  "chart": {
+    "title": "Price Confirmation and Current Stress",
+    "path": "processed/defense_index_chart.svg",
+    "methodology": "Daily-rebalanced equal weight of 11 constituents after converting adjusted local prices to USD. ACWI is the USD benchmark. Non-synchronous closes and holiday forward-fills create daily timing noise.",
+    "annotation_event_ids": [
+      "E0002",
+      "E0003",
+      "E0005",
+      "E0008",
+      "E0013",
+      "E0017",
+      "E0021",
+      "E0024"
+    ]
+  },
+  "key_event_ids": [
+    "E0001",
+    "E0002",
+    "E0003",
+    "E0004",
+    "E0005",
+    "E0006",
+    "E0007",
+    "E0008",
+    "E0009",
+    "E0010",
+    "E0011",
+    "E0012",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0016",
+    "E0017",
+    "E0018",
+    "E0019",
+    "E0020",
+    "E0021",
+    "E0022",
+    "E0023",
+    "E0024",
+    "E0025",
+    "E0026",
+    "E0027",
+    "E0032"
+  ],
+  "source_ids": [
+    "S0001",
+    "S0002",
+    "S0003",
+    "S0004",
+    "S0005",
+    "S0006",
+    "S0007",
+    "S0008",
+    "S0009",
+    "S0010",
+    "S0011",
+    "S0012",
+    "S0013",
+    "S0014",
+    "S0015",
+    "S0016",
+    "S0017",
+    "S0018",
+    "S0019",
+    "S0020",
+    "S0021",
+    "S0022",
+    "S0023",
+    "S0024",
+    "S0025",
+    "S0026",
+    "S0027",
+    "S0028",
+    "S0029",
+    "S0030",
+    "S0031",
+    "S0032",
+    "S0033",
+    "S0034",
+    "S0035",
+    "S0036",
+    "S0037"
+  ],
+  "limitations": [
+    "The index is equal weighted and daily rebalanced; it is a research proxy, not a tradable portfolio after costs and taxes.",
+    "Several constituents have material commercial exposure, while major private and unselected defence suppliers are absent.",
+    "Company backlog definitions differ and should not be summed.",
+    "Current 2026 budgets and some market observations are estimates subject to revision."
+  ]
+}

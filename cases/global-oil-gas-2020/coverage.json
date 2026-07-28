@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-25T19:28:12.165027+00:00",
+  "search_passes": [
+    {
+      "pass_id": "P01",
+      "type": "chronology",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "chronology",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 63,
+      "material_events_added": 7,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P02",
+      "type": "root-source backfill",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "root-source backfill",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 31,
+      "material_events_added": 3,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P03",
+      "type": "stock and subsection cross-section",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "stock and subsection cross-section",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 88,
+      "material_events_added": 4,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P04",
+      "type": "contradiction and failure-mode search",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "contradiction and failure-mode search",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 38,
+      "material_events_added": 4,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P05",
+      "type": "positioning, inventories and physical balance",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "positioning, inventories and physical balance",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 27,
+      "material_events_added": 4,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P06",
+      "type": "China demand and stock-proxy search",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "China demand and stock-proxy search",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 24,
+      "material_events_added": 2,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P07",
+      "type": "incremental saturation",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "incremental saturation",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 18,
+      "material_events_added": 0,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P08",
+      "type": "incremental saturation",
+      "run_at": "2026-07-25T19:28:12.165027+00:00",
+      "query_or_method": "incremental saturation",
+      "source_family": "all",
+      "time_window": "2020-2026",
+      "entities": "energy equities and physical-market counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 17,
+      "material_events_added": 0,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    }
+  ],
+  "matrix": [
+    {
+      "time_segment": "reset_2020",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "reset_2020",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "reset_2020",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "reset_2020",
+      "source_family": "demand_china",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "reset_2020",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "breakout_2020",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "breakout_2020",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "breakout_2020",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "breakout_2020",
+      "source_family": "demand_china",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "breakout_2020",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "validation_2021_2022",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "validation_2021_2022",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "validation_2021_2022",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "validation_2021_2022",
+      "source_family": "demand_china",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "validation_2021_2022",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "late_validation_2023_2025",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "late_validation_2023_2025",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "late_validation_2023_2025",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "late_validation_2023_2025",
+      "source_family": "demand_china",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "late_validation_2023_2025",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "demand_china",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "notes": "Covered in the logged chronology, contradiction and alternative-data passes."
+    }
+  ],
+  "contradiction_search_complete": true,
+  "root_source_backfill_complete": true,
+  "consecutive_zero_material_passes": 2,
+  "remaining_gaps": [
+    "No complete public global or China strategic-plus-commercial crude stock series",
+    "Current XLE/XOP holdings do not reconstruct historical constituents",
+    "Comparable point-in-time valuation and company-level buyback attribution are incomplete",
+    "Some non-U.S. equities without liquid U.S. listings are omitted"
+  ],
+  "confidence_impact": "High confidence in subsection return hierarchy and current U.S./STEO facts; medium confidence in China stock direction and the durability inference."
+}

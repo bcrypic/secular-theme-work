@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "global-energy-2025",
+  "title": "Global Energy Since 2025",
+  "case_type": "live",
+  "archetype": "multi-bottleneck physical-energy and capital-discipline cycle",
+  "status": "active_with_supply_restoration_stress",
+  "research_start": "2026-07-25",
+  "research_cutoff": "2026-07-25",
+  "boundary": {
+    "start": "2024-12-26",
+    "end": "2026-07-24",
+    "rationale": "Late-2024 LNG commissioning starts the setup; 2025 shows selective downstream/integrated leadership; IXC confirms broad relative breakout on 2 January 2026."
+  },
+  "anchor": {
+    "symbol": "IXC",
+    "description": "iShares Global Energy ETF adjusted-close total-return proxy",
+    "exposure": "Global listed energy producers and distributors",
+    "gaps": "Current IXC is 54% integrated and 28% XOM/CVX; it underrepresents pure refiners, LNG exporters, offshore drillers, subsea and smaller shale producers."
+  },
+  "benchmark": {
+    "symbol": "SPY",
+    "description": "SPDR S&P 500 ETF adjusted-close total-return proxy"
+  },
+  "price_method": {
+    "confirmation_rule": "First 2026 session at a new 126-session IXC high with positive 20-session return relative to SPY",
+    "response_windows": [
+      1,
+      10,
+      20
+    ],
+    "return_field": "USD adjusted close; local global listings converted with daily FX and GBP pence normalization"
+  },
+  "hypotheses": {
+    "structural_driver": "Refining closures, LNG export ramps, Canadian takeaway and offshore project scarcity created separate monetizable bottlenecks before oil itself broke out.",
+    "bottleneck": "Usable refinery capacity, LNG/pipeline throughput and long-cycle offshore equipment\u2014not crude reserves alone.",
+    "monetization": "Crack spreads, paid throughput, backlog/dayrates and disciplined distributions convert physical constraints into equity returns.",
+    "reflexive_loop": "Strong cash returns favor low-decline conventional/integrated and infrastructure assets, while high shale reinvestment elasticity limits pure fracking rerating.",
+    "competing": "The 2026 broad move may be a temporary Hormuz outage premium rather than a durable secular acceleration.",
+    "failure_mode": "Hormuz normalization plus weak China demand produces sustained global inventory builds and compresses cracks, upstream cash flow and service utilization."
+  },
+  "breakout": {
+    "catalyst_event_id": "E0009",
+    "confirmation_date": "2026-01-02"
+  },
+  "current_phase": "validation_with_supply_restoration_stress",
+  "confidence": "medium_high",
+  "open_questions": [
+    "Will projected Q4 2026 builds appear in realized inventories?",
+    "Can refining cracks remain elevated as crude supply returns?",
+    "Will LNG export growth tighten gas producer economics or remain mainly an infrastructure benefit?",
+    "Will offshore backlog convert at higher utilization and free cash flow?"
+  ],
+  "continuation_question": "Can downstream, LNG/infrastructure and long-cycle conventional cash returns remain strong after the Hormuz outage premium fades and the global crude balance moves toward supply restoration?"
+}

@@ -1,0 +1,75 @@
+ticker,name,location,currency,source,ixc_weight_pct,yahoo_ticker,primary_commodity,value_chain,production_model,fracking_exposure,geography_bucket,dominant_driver,taxonomy_complete
+XOM,EXXONMOBIL HOLDINGS CORP,United States,USD,IXC current holding,17.94,XOM,Diversified oil & gas,Integrated,U.S. integrated / shale-linked,Mixed,United States,"Oil, gas, refining and chemicals",True
+CVX,CHEVRON CORP,United States,USD,IXC current holding,10.04,CVX,Diversified oil & gas,Integrated,U.S. integrated / shale-linked,Mixed,United States,"Oil, gas, LNG and refining",True
+SHEL,SHELL PLC,United Kingdom,GBP,IXC current holding,6.88,SHEL.L,Diversified oil & gas,Integrated,Global integrated / LNG-heavy,Low,Europe,"Oil, LNG, trading and refining",True
+TTE,TOTALENERGIES,France,EUR,IXC current holding,5.0,TTE.PA,Diversified oil & gas,Integrated,Global integrated / LNG-heavy,Low,Europe,"Oil, LNG, power and refining",True
+COP,CONOCOPHILLIPS,United States,USD,IXC current holding,4.04,COP,Oil-linked,E&P,U.S. shale plus global conventional,High,United States,"Oil prices, shale productivity and LNG",True
+ENB,ENBRIDGE INC,Canada,CAD,IXC current holding,3.4,ENB.TO,Gas & LNG-linked,Midstream,North American infrastructure,Shale-linked,Canada,"Volumes, regulated returns and LNG connections",True
+BP.,BP PLC,United Kingdom,GBP,IXC current holding,3.21,BP.L,Diversified oil & gas,Integrated,Global integrated,Low,Europe,"Oil, gas and refining",True
+CNQ,CANADIAN NATURAL RESOURCES LTD,Canada,CAD,IXC current holding,2.7,CNQ.TO,Oil-linked,E&P,Canadian oil sands / heavy oil,Low,Canada,Heavy oil differentials and long-life assets,True
+WMB,WILLIAMS INC,United States,USD,IXC current holding,2.54,WMB,Gas & LNG-linked,Midstream,U.S. gas infrastructure,Shale-linked,United States,"Gas volumes, power and LNG feedgas",True
+MPC,MARATHON PETROLEUM CORP,United States,USD,IXC current holding,2.52,MPC,Refining & products,Refining,U.S. downstream,Not applicable,United States,"Crack spreads, utilization and buybacks",True
+VLO,VALERO ENERGY CORP,United States,USD,IXC current holding,2.5,VLO,Refining & products,Refining,U.S. downstream,Not applicable,United States,Crack spreads and utilization,True
+PSX,PHILLIPS 66,United States,USD,IXC current holding,2.29,PSX,Refining & products,Refining / midstream,U.S. downstream,Not applicable,United States,"Crack spreads, chemicals and midstream",True
+SU,SUNCOR ENERGY INC,Canada,CAD,IXC current holding,2.16,SU.TO,Oil-linked,Integrated,Canadian oil sands / refining,Low,Canada,Oil sands utilization and refining,True
+EOG,EOG RESOURCES INC,United States,USD,IXC current holding,2.14,EOG,Oil-linked,E&P,U.S. shale,High,United States,Shale oil productivity and capital discipline,True
+TRP,TC ENERGY CORP,Canada,CAD,IXC current holding,2.01,TRP.TO,Gas & LNG-linked,Midstream,North American infrastructure,Shale-linked,Canada,Gas pipelines and project execution,True
+SLB,SLB NV,United States,USD,IXC current holding,1.95,SLB,Upstream capex-linked,Oilfield services,Global / offshore services,Mixed,Global services,International and offshore capex,True
+KMI,KINDER MORGAN INC,United States,USD,IXC current holding,1.77,KMI,Gas & LNG-linked,Midstream,U.S. gas infrastructure,Shale-linked,United States,"Gas volumes, power and LNG feedgas",True
+TRGP,TARGA RESOURCES CORP,United States,USD,IXC current holding,1.69,TRGP,Gas & NGL-linked,Midstream,U.S. shale infrastructure,Shale-linked,United States,Permian gas/NGL volumes and fractionation,True
+OKE,ONEOK INC,United States,USD,IXC current holding,1.62,OKE,Gas & NGL-linked,Midstream,U.S. shale infrastructure,Shale-linked,United States,NGL/gas volumes and integration,True
+BKR,BAKER HUGHES CLASS A,United States,USD,IXC current holding,1.53,BKR,Upstream capex & LNG-linked,Oilfield services,Equipment / LNG technology,Mixed,Global services,LNG equipment and upstream capex,True
+DVN,DEVON ENERGY CORP,United States,USD,IXC current holding,1.44,DVN,Oil-linked,E&P,U.S. shale,High,United States,Shale oil and variable cash returns,True
+ENI,ENI,Italy,EUR,IXC current holding,1.44,ENI.MI,Diversified oil & gas,Integrated,Global integrated / conventional,Low,Europe,"Oil, gas/LNG and refining",True
+WDS,WOODSIDE ENERGY GROUP LTD,Australia,AUD,IXC current holding,1.16,WDS.AX,Gas & LNG-linked,E&P / LNG,Offshore conventional / LNG,Low,Asia-Pacific,Asian LNG and offshore project execution,True
+OXY,OCCIDENTAL PETROLEUM CORP,United States,USD,IXC current holding,1.15,OXY,Oil-linked,E&P,U.S. shale plus chemicals,High,United States,Permian oil and deleveraging,True
+CVE,CENOVUS ENERGY,Canada,CAD,IXC current holding,1.11,CVE.TO,Oil-linked,Integrated,Canadian oil sands / refining,Low,Canada,"Heavy oil, utilization and refining",True
+FANG,DIAMONDBACK ENERGY INC,United States,USD,IXC current holding,1.1,FANG,Oil-linked,E&P,U.S. shale,High,United States,Permian productivity and returns,True
+CCO,CAMECO CORP,Canada,CAD,IXC current holding,1.07,CCO.TO,Adjacent / uranium,Uranium,Nuclear fuel,Not applicable,Canada,Uranium and nuclear contracting,True
+PBRA,PETROLEO BRASILEIRO ADR REPTG PRE,Brazil,USD,IXC current holding,1.03,PBR-A,Oil-linked,Integrated,NOC / deepwater,Low,Emerging markets,Brazil pre-salt oil and policy,True
+PBR,PETROLEO BRASILEIRO ADR REPTG SA,Brazil,USD,IXC current holding,0.97,PBR,Oil-linked,Integrated,NOC / deepwater,Low,Emerging markets,Brazil pre-salt oil and policy,True
+EQNR,EQUINOR,Norway,NOK,IXC current holding,0.96,EQNR.OL,Diversified oil & gas,Integrated,European offshore / gas-heavy,Low,Europe,North Sea oil and European gas,True
+EQT,EQT CORP,United States,USD,IXC current holding,0.92,EQT,Gas & LNG-linked,E&P,U.S. shale gas,High,United States,"Henry Hub, LNG feedgas and basis",True
+REP,REPSOL SA,Spain,EUR,IXC current holding,0.92,REP.MC,Diversified oil & gas,Integrated,Global integrated,Low,Europe,"Oil, gas and refining",True
+PPL,PEMBINA PIPELINE CORP,Canada,CAD,IXC current holding,0.82,PPL.TO,Gas & NGL-linked,Midstream,Canadian infrastructure,Shale-linked,Canada,"Volumes, fractionation and LNG connections",True
+HAL,HALLIBURTON,United States,USD,IXC current holding,0.76,HAL,Upstream capex-linked,Oilfield services,U.S. shale services,High,Global services,North American completions and international capex,True
+857,PETROCHINA LTD H,China,HKD,IXC current holding,0.75,0857.HK,Diversified oil & gas,Integrated,NOC / onshore conventional,Low,Emerging markets,China oil/gas production and policy,True
+TPL,TEXAS PACIFIC LAND CORP,United States,USD,IXC current holding,0.68,TPL,Oil-linked,Minerals / royalties,Permian royalty / water,High,United States,Permian volumes and royalty economics,True
+5020,ENEOS HOLDINGS INC,Japan,JPY,IXC current holding,0.61,5020.T,Refining & products,Integrated,Japan downstream-heavy,Low,Asia-Pacific,Refining margins and domestic products,True
+EXE,EXPAND ENERGY CORP,United States,USD,IXC current holding,0.6,EXE,Gas & LNG-linked,E&P,U.S. shale gas,High,United States,"Henry Hub, LNG feedgas and basis",True
+1605,INPEX CORP,Japan,JPY,IXC current holding,0.57,1605.T,Oil & LNG-linked,E&P,Offshore conventional / LNG,Low,Asia-Pacific,"Oil, Ichthys LNG and project execution",True
+IMO,IMPERIAL OIL LTD,Canada,CAD,IXC current holding,0.53,IMO.TO,Oil-linked,Integrated,Canadian oil sands / refining,Low,Canada,Oil sands and refining,True
+STO,SANTOS LTD,Australia,AUD,IXC current holding,0.49,STO.AX,Gas & LNG-linked,E&P / LNG,Offshore conventional / LNG,Low,Asia-Pacific,Asian LNG and upstream projects,True
+TOU,TOURMALINE OIL CORP,Canada,CAD,IXC current holding,0.47,TOU.TO,Gas & LNG-linked,E&P,Canadian gas / liquids,High,Canada,"AECO gas, liquids and LNG linkage",True
+NESTE,NESTE,Finland,EUR,IXC current holding,0.45,NESTE.HE,Adjacent / renewable fuels,Renewable refining,European renewable fuels,Not applicable,Europe,Renewable diesel margins and policy,True
+APA,APA CORP,United States,USD,IXC current holding,0.36,APA,Oil-linked,E&P,U.S. shale plus global conventional,High,United States,"Oil, Permian and international exploration",True
+AKRBP,AKER BP,Norway,NOK,IXC current holding,0.3,AKRBP.OL,Oil-linked,E&P,North Sea offshore,Low,Europe,North Sea oil and project delivery,True
+OMV,OMV AG,Austria,EUR,IXC current holding,0.29,OMV.VI,Diversified oil & gas,Integrated,European integrated,Low,Europe,"Oil, gas and chemicals",True
+GALP,GALP ENERGIA SGPS SA CLASS B,Portugal,EUR,IXC current holding,0.27,GALP.LS,Oil-linked,Integrated,Atlantic conventional / refining,Low,Europe,"Oil discoveries, production and refining",True
+TEN,TENARIS SA,Italy,EUR,IXC current holding,0.26,TEN.MI,Upstream capex-linked,Oilfield equipment,Pipe / global projects,Low,Global services,Offshore/onshore project sanctioning,True
+DCC,DCC ENERGY PLC,United Kingdom,GBP,IXC current holding,0.2,DCC.L,Distribution,Distribution,European energy distribution,Not applicable,Europe,Distribution margins and portfolio actions,True
+EC,ECOPETROL ADR REPRESENTING SA,Colombia,USD,IXC current holding,0.11,EC,Oil-linked,Integrated,NOC / conventional,Low,Emerging markets,Colombia oil and policy,True
+LNG,Cheniere Energy,United States,USD,satellite expression,,LNG,Gas & LNG-linked,LNG exporter,U.S. LNG infrastructure,Shale-linked,United States,Contracted LNG volumes and spreads,True
+CQP,Cheniere Energy Partners,United States,USD,satellite expression,,CQP,Gas & LNG-linked,LNG exporter,U.S. LNG infrastructure,Shale-linked,United States,Contracted LNG volumes and distributions,True
+GLNG,Golar LNG,Bermuda,USD,satellite expression,,GLNG,Gas & LNG-linked,LNG infrastructure,Floating LNG,Low,Global LNG,FLNG utilization and contracting,True
+FLNG,FLEX LNG,Bermuda,USD,satellite expression,,FLNG,Gas & LNG-linked,LNG shipping,LNG shipping,Low,Global LNG,LNG shipping rates and distributions,True
+AR,Antero Resources,United States,USD,satellite expression,,AR,Gas & NGL-linked,E&P,U.S. shale gas / NGL,High,United States,"Henry Hub, NGLs and LNG feedgas",True
+RRC,Range Resources,United States,USD,satellite expression,,RRC,Gas & LNG-linked,E&P,U.S. shale gas,High,United States,Henry Hub and LNG feedgas,True
+CNX,CNX Resources,United States,USD,satellite expression,,CNX,Gas & LNG-linked,E&P,U.S. shale gas,High,United States,Appalachian gas and basis,True
+PR,Permian Resources,United States,USD,satellite expression,,PR,Oil-linked,E&P,U.S. shale,High,United States,Permian oil productivity,True
+CHRD,Chord Energy,United States,USD,satellite expression,,CHRD,Oil-linked,E&P,U.S. shale,High,United States,Williston oil productivity,True
+NOG,Northern Oil and Gas,United States,USD,satellite expression,,NOG,Oil-linked,E&P,U.S. shale non-operated,High,United States,Shale acquisitions and operator activity,True
+PBF,PBF Energy,United States,USD,satellite expression,,PBF,Refining & products,Refining,U.S. downstream,Not applicable,United States,Crack spreads and utilization,True
+DINO,HF Sinclair,United States,USD,satellite expression,,DINO,Refining & products,Refining,U.S. downstream,Not applicable,United States,Midcontinent/West cracks and utilization,True
+VAL,Valaris,Bermuda,USD,satellite expression,,VAL,Upstream capex-linked,Offshore driller,Offshore drilling,Low,Global services,Deepwater dayrates and backlog,True
+NE,Noble Corporation,United Kingdom,USD,satellite expression,,NE,Upstream capex-linked,Offshore driller,Offshore drilling,Low,Global services,Deepwater dayrates and backlog,True
+RIG,Transocean,Switzerland,USD,satellite expression,,RIG,Upstream capex-linked,Offshore driller,Offshore drilling,Low,Global services,"Deepwater dayrates, utilization and debt",True
+TDW,Tidewater,United States,USD,satellite expression,,TDW,Upstream capex-linked,Offshore marine,Offshore vessel supply,Low,Global services,Offshore vessel dayrates and utilization,True
+FTI,TechnipFMC,United Kingdom,USD,satellite expression,,FTI,Upstream capex-linked,Subsea equipment,Subsea / offshore,Low,Global services,"Subsea orders, backlog and margins",True
+NOV,NOV,United States,USD,satellite expression,,NOV,Upstream capex-linked,Oilfield equipment,Global equipment,Mixed,Global services,Rig/equipment capex,True
+HP,Helmerich & Payne,United States,USD,satellite expression,,HP,Upstream capex-linked,Land driller,U.S. shale drilling,High,Global services,U.S. rig activity and dayrates,True
+NBR,Nabors Industries,Bermuda,USD,satellite expression,,NBR,Upstream capex-linked,Land driller,Land drilling,High,Global services,U.S./international rig activity,True
+KOS,Kosmos Energy,United States,USD,satellite expression,,KOS,Oil & LNG-linked,E&P,Offshore exploration,Low,Global offshore,"Project execution, oil and LNG",True
+MUR,Murphy Oil,United States,USD,satellite expression,,MUR,Oil-linked,E&P,Offshore plus conventional,Low,Global offshore,Oil and offshore project execution,True
+VIST,Vista Energy,Mexico/Argentina,USD,satellite expression,,VIST,Oil-linked,E&P,Argentina shale,High,Emerging markets,Vaca Muerta productivity and Argentina policy,True
+YPF,YPF,Argentina,USD,satellite expression,,YPF,Oil-linked,Integrated,NOC / Argentina shale,High,Emerging markets,Vaca Muerta and Argentina policy,True

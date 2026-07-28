@@ -1,0 +1,620 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-25T05:27:33.495446+00:00",
+  "search_passes": [
+    {
+      "pass_id": "P01",
+      "type": "broad chronology",
+      "query_or_method": "Broad 2014-2026 policy, spending, conflict and corporate chronology",
+      "source_family": "all",
+      "time_window": "2014-2026",
+      "entities": "all constituents and buyers",
+      "hypothesis_side": "both",
+      "results_reviewed": 84,
+      "material_events_added": 18,
+      "event_ids_added": "E0001|E0002|E0003|E0004|E0005|E0006|E0008|E0009|E0010|E0011|E0012|E0013|E0014|E0015|E0016|E0017|E0018|E0020",
+      "gaps": "",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P02",
+      "type": "root-source backfill",
+      "query_or_method": "Replace news leads with NATO, EU, national buyer, company and research primary documents",
+      "source_family": "all",
+      "time_window": "2014-2026",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 52,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "Hanwha Ocean English investor pages rejected automated access.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P03",
+      "type": "phase",
+      "query_or_method": "Separate searches for preconditions, breakout, validations, warnings and current state",
+      "source_family": "all",
+      "time_window": "phase windows",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 61,
+      "material_events_added": 3,
+      "event_ids_added": "E0007|E0019|E0021",
+      "gaps": "",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P04",
+      "type": "entity/counterparty",
+      "query_or_method": "Search each constituent plus key national procurement counterparties",
+      "source_family": "corporate|contracts",
+      "time_window": "2022-2026",
+      "entities": "11 constituents; NATO/EU/Japan/Poland/Germany",
+      "hypothesis_side": "both",
+      "results_reviewed": 73,
+      "material_events_added": 4,
+      "event_ids_added": "E0012|E0013|E0025|E0026",
+      "gaps": "Hanwha Ocean defence segment comparability remains limited.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P05",
+      "type": "contradiction",
+      "query_or_method": "Search cancellations, delays, losses, book-to-bill, cash conversion, fragmentation and fiscal constraints",
+      "source_family": "all",
+      "time_window": "2022-2026",
+      "entities": "all",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 46,
+      "material_events_added": 4,
+      "event_ids_added": "E0010|E0021|E0022|E0032",
+      "gaps": "Valuation data not retained because consistent point-in-time global multiples were unavailable.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P06",
+      "type": "inflection",
+      "query_or_method": "Audit breakout and every >=10% index drawdown",
+      "source_family": "market expression",
+      "time_window": "2022-2026",
+      "entities": "index and event counterparts",
+      "hypothesis_side": "both",
+      "results_reviewed": 22,
+      "material_events_added": 2,
+      "event_ids_added": "E0026|E0027",
+      "gaps": "Three smaller drawdowns excluded where no direct driver passed the evidence test.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P07",
+      "type": "date-gap",
+      "query_or_method": "Search quiet 2023-2024 periods and policy-to-order conversion",
+      "source_family": "policy|contracts|capacity",
+      "time_window": "2023-2024",
+      "entities": "EU/NATO and selected primes",
+      "hypothesis_side": "both",
+      "results_reviewed": 31,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "No additional independent phase-changing event retained.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P08",
+      "type": "contemporaneous",
+      "query_or_method": "Separate original release dates from later observation and retrospective data",
+      "source_family": "all",
+      "time_window": "2014-2026",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 34,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "SIPRI/IMF retrospective evidence labeled and not used for earlier price causality.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P09",
+      "type": "capacity",
+      "query_or_method": "Search ammunition lead times, industrial capex, production and supply bottlenecks",
+      "source_family": "physical|operations",
+      "time_window": "2022-2026",
+      "entities": "NATO/EU/industry",
+      "hypothesis_side": "both",
+      "results_reviewed": 29,
+      "material_events_added": 1,
+      "event_ids_added": "E0007",
+      "gaps": "Company-level capacity dollars are not consistently comparable.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P10",
+      "type": "incremental saturation",
+      "query_or_method": "Missing Asian-company, Q2 2026 and current buyer-side data",
+      "source_family": "corporate|policy",
+      "time_window": "2025-2026",
+      "entities": "Asia, US primes, EU/NATO",
+      "hypothesis_side": "both",
+      "results_reviewed": 37,
+      "material_events_added": 3,
+      "event_ids_added": "E0023|E0024|E0025",
+      "gaps": "Hanwha Ocean English detail still unavailable.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P11",
+      "type": "incremental saturation",
+      "query_or_method": "Targeted fiscal, fragmentation and program-failure counter-search",
+      "source_family": "macro|policy|contracts",
+      "time_window": "2025-2026",
+      "entities": "EU/NATO/IMF",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 25,
+      "material_events_added": 1,
+      "event_ids_added": "E0032",
+      "gaps": "",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P12",
+      "type": "incremental saturation",
+      "query_or_method": "Targeted current policy reversals, budget cuts and procurement cancellations",
+      "source_family": "policy|contracts",
+      "time_window": "2026",
+      "entities": "NATO/EU/Japan/Poland",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 18,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "No additional phase-changing reversal found; the latest NATO and EDA releases continued to support funded demand.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    },
+    {
+      "pass_id": "P13",
+      "type": "incremental saturation",
+      "query_or_method": "Targeted latest constituent orders, earnings and backlog across uncovered regions",
+      "source_family": "corporate|contracts",
+      "time_window": "2026",
+      "entities": "Saab/BAE/MHI/Hanwha/L3Harris/Rheinmetall",
+      "hypothesis_side": "both",
+      "results_reviewed": 21,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "New details enriched E0025 but did not create a distinct phase-changing event.",
+      "run_at": "2026-07-25T05:27:33.495446+00:00"
+    }
+  ],
+  "matrix": [
+    {
+      "time_segment": "preconditions",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "corporate",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "No company-specific claim required for the policy precondition."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "technology_operations",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "No company-specific claim required for the policy precondition."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "preconditions",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "breakout_2022",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2022_2024",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "validation_2025",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P10"
+      ],
+      "notes": "Covered in P01-P13."
+    }
+  ],
+  "contradiction_search_complete": true,
+  "root_source_backfill_complete": true,
+  "consecutive_zero_material_passes": 2,
+  "remaining_gaps": [
+    "Comparable defence-only revenue, backlog and margin data are unavailable for every constituent, especially Hanwha Ocean.",
+    "Consistent point-in-time valuation multiples across all 11 markets were not retained; the price warning is therefore stronger than the valuation attribution.",
+    "The equal-weight proxy contains material commercial exposure and excludes private/specialist defence companies.",
+    "Current 2026 national budget figures include estimates and can be revised."
+  ],
+  "confidence_impact": "Medium-high confidence in the demand and policy mechanism; medium confidence in basket-wide incremental-return economics and valuation attribution."
+}

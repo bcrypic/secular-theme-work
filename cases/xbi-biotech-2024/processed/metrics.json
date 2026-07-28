@@ -1,0 +1,14 @@
+{
+  "theme_start": "2024-01-02",
+  "breakout_session": "2025-08-22",
+  "as_of": "2026-07-23",
+  "breakout_rule_confirmed": true,
+  "xbi_return_since_2024": 0.6975149677215833,
+  "spy_return_since_2024": 0.6089039561039948,
+  "relative_since_2024": 0.08861101161758844,
+  "xbi_return_since_breakout": 0.6819922021598324,
+  "spy_return_since_breakout": 0.15659018825284066,
+  "current_peak": "2026-07-09",
+  "drawdown_from_current_peak": -0.07335039652603403,
+  "maximum_drawdown_since_2024": -0.32994530144102274
+}

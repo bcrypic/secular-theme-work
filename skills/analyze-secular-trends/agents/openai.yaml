@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Secular Trends"
+  short_description: "Build event-complete secular-trend research"
+  default_prompt: "Use $analyze-secular-trends to analyze this theme with exhaustive event discovery, data-quality controls, and an auditable HTML report."

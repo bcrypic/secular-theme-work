@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-07-25T08:02:58.611682+00:00",
+  "holdings_as_of": "2026-07-23",
+  "price_last_available": "2026-07-23",
+  "holdings_source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xbi.xlsx",
+  "holdings_sha256": "5a1ce0ee43807a9b47500690e33ac5ab30154dd11fba4307a6ce439f8e03b32b",
+  "price_provider": "Yahoo Finance via yfinance",
+  "start": "2024-01-02",
+  "breakout": "2025-08-22",
+  "end_exclusive": "2026-07-26",
+  "equity_holdings_after_filter": 147,
+  "acquisition_exit_tickers": {
+    "BPMC": {
+      "name": "Blueprint Medicines",
+      "deal": "Sanofi",
+      "announcement": "2025-06-02"
+    },
+    "VRNA": {
+      "name": "Verona Pharma",
+      "deal": "Merck",
+      "announcement": "2025-07-09"
+    },
+    "ETNB": {
+      "name": "89bio",
+      "deal": "Roche",
+      "announcement": "2025-09-18"
+    },
+    "AKRO": {
+      "name": "Akero Therapeutics",
+      "deal": "Novo Nordisk",
+      "announcement": "2025-10-09"
+    },
+    "NUVL": {
+      "name": "Nuvalent",
+      "deal": "GSK",
+      "announcement": "2026-06-09"
+    }
+  },
+  "price_failures": [
+    "AKRO",
+    "BPMC",
+    "ETNB",
+    "VRNA"
+  ],
+  "methodology": [
+    "Adjusted-close total returns use the first eligible session on or after each fixed start date.",
+    "Companies not trading by the fixed start are excluded from that comparable cohort and ranked separately from first available price.",
+    "Current holdings create survivorship bias; selected acquisition exits are shown separately and are not treated as a complete historical-membership reconstruction.",
+    "Current ETF weights are descriptive only and are not used to reconstruct historical contribution."
+  ]
+}

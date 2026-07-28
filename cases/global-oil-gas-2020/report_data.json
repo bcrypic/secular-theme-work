@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "title": "Post-COVID Global Oil & Gas Equity Cycle",
+  "subtitle": "Which subsections won, why, and what the physical market says now",
+  "as_of": "2026-07-25",
+  "executive_thesis": "Refiners were the strongest repeatable equity subsection, while midstream/LNG produced the best persistence; the live cycle remains supported by current inventory tightness but is challenged by projected global builds and weak China run rates.",
+  "current_judgment": "Active, but with a material forward-balance warning rather than a confirmed end.",
+  "snapshot": [
+    {
+      "label": "Best robust subsection",
+      "value": "Refiners: +653% median"
+    },
+    {
+      "label": "Best durability",
+      "value": "Midstream/LNG: +393%, -26% median drawdown"
+    },
+    {
+      "label": "WTI positioning",
+      "value": "22nd percentile of trailing three years"
+    },
+    {
+      "label": "Forward warning",
+      "value": "EIA: Q4 2026 builds"
+    }
+  ],
+  "causal_spine": [
+    {
+      "event_id": "E0001",
+      "implication": "The negative-price reset crushed expectations and investment."
+    },
+    {
+      "event_id": "E0003",
+      "implication": "The vaccine shock made reopening demand investable."
+    },
+    {
+      "event_id": "E0005",
+      "implication": "Cash flow exceeding capex validated equity monetization."
+    },
+    {
+      "event_id": "E0006",
+      "implication": "Energy security broadened the cycle."
+    },
+    {
+      "event_id": "E0013",
+      "implication": "Projected builds now define the continuation test."
+    }
+  ],
+  "mechanism_audit": [
+    {
+      "layer": "Physical",
+      "evidence": "Low current stocks but projected builds",
+      "establishes": "Tight today, looser forecast",
+      "does_not_establish": "That builds will occur"
+    },
+    {
+      "layer": "Corporate",
+      "evidence": "Refiner/midstream leadership and producer cash discipline",
+      "establishes": "Cash returns mattered",
+      "does_not_establish": "Future returns at lower prices"
+    },
+    {
+      "layer": "Positioning",
+      "evidence": "WTI 22nd and Brent 45th percentiles",
+      "establishes": "No crowded long endpoint",
+      "does_not_establish": "Fundamental demand"
+    }
+  ],
+  "decision_card": {
+    "question": "Can capital discipline and infrastructure/conversion scarcity preserve acceptable cash returns if restored supply and softer China demand push the global oil balance into sustained builds?",
+    "support": [
+      "Low current stocks",
+      "Uncrowded positioning",
+      "Persistent infrastructure returns"
+    ],
+    "warnings": [
+      "Projected builds",
+      "Weak China runs"
+    ],
+    "break_condition": "Realized builds plus broad cash-return cuts"
+  },
+  "chart": {
+    "title": "Median total return by energy subsection",
+    "path": "report.html#median-total-return-by-subsection",
+    "methodology": "Current XLE/XOP holdings plus manual global/gap additions; adjusted closes; fixed current-identity cohort; robust n>=5",
+    "annotation_event_ids": [
+      "E0003",
+      "E0006"
+    ]
+  },
+  "key_event_ids": [
+    "E0001",
+    "E0002",
+    "E0003",
+    "E0004",
+    "E0005",
+    "E0006",
+    "E0010",
+    "E0011",
+    "E0012",
+    "E0013"
+  ],
+  "source_ids": [
+    "S0001",
+    "S0002",
+    "S0003",
+    "S0004",
+    "S0005",
+    "S0006",
+    "S0007",
+    "S0008",
+    "S0009",
+    "S0010",
+    "S0011",
+    "S0012",
+    "S0013",
+    "S0014",
+    "S0015",
+    "S0016",
+    "S0017",
+    "S0018"
+  ],
+  "limitations": [
+    "Current-holdings survivorship",
+    "Yahoo adjusted-price proxy",
+    "No complete China inventory series",
+    "STEO forecast uncertainty",
+    "Subsector labels simplify diversified businesses"
+  ]
+}

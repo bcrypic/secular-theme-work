@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-07-25T19:59:31.193599+00:00",
+  "crack_proxy": {
+    "2025_average_usd_per_bbl": 21.745129032258063,
+    "2025_q4_average": 23.584225806451617,
+    "2026_ytd_average": 42.60567647058823,
+    "latest": 68.80799999999999
+  },
+  "lng": {
+    "jan_2025_exports_bcfd": 13.385500935,
+    "dec_2025_exports_bcfd": 18.363463968,
+    "growth": 0.37189217326814994,
+    "dry_gas_production_growth": 0.07044937321129807
+  },
+  "positioning": {
+    "wti_latest_date": "2026-07-21",
+    "wti_net_pct_oi": 0.0343145326301551,
+    "wti_3y_percentile": 0.2179487179487179,
+    "brent_latest_date": "2026-07-21",
+    "brent_net_pct_oi": 0.0703623337510989,
+    "brent_3y_percentile": 0.4487179487179487
+  },
+  "inventories": {
+    "us_latest_date": "2026-07-17",
+    "us_commercial_mmbbl": 411.675,
+    "us_vs_5y_mmbbl": -32.68903461538459,
+    "q2_2026_world_draw_mbd": 5.0809952916666665,
+    "q3_2026_world_draw_mbd": 2.2142433902666667,
+    "q4_2026_world_build_mbd": 2.7389170737666664,
+    "forecast_2027_build_mbd": 5.0198685703249994
+  },
+  "china": [
+    {
+      "month": "2026-04-01 00:00:00",
+      "imports_mbd": 9.37,
+      "runs_mbd": 13.352816666666666,
+      "apparent_crude_balance_mbd": 0.400523333333334
+    },
+    {
+      "month": "2026-05-01 00:00:00",
+      "imports_mbd": 7.8,
+      "runs_mbd": 12.70218064516129,
+      "apparent_crude_balance_mbd": -0.5112741935483864
+    },
+    {
+      "month": "2026-06-01 00:00:00",
+      "imports_mbd": 7.12,
+      "runs_mbd": 12.51964,
+      "apparent_crude_balance_mbd": -0.9723200000000016
+    }
+  ],
+  "rigs": {
+    "post_2020_peak": 791,
+    "may_2026": 553
+  },
+  "limitations": [
+    "The 3-2-1 crack is a simplified New York Harbor product proxy and not a company-specific realized margin.",
+    "STEO after June 2026 is forecast.",
+    "COT positions are lagged Tuesday observations.",
+    "China apparent balance is directional and not a complete inventory measure."
+  ]
+}

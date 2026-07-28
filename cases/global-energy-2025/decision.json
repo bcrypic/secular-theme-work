@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-07-25",
+  "current_phase": "validation_with_supply_restoration_stress",
+  "thesis_state": "active_but_the_2026_outage_premium_is_being_tested",
+  "continuation_or_resolution_question": "Can downstream, LNG/infrastructure and long-cycle conventional cash returns remain strong after the Hormuz outage premium fades and the global crude balance moves toward supply restoration?",
+  "validated_event_ids": [
+    "E0003",
+    "E0006",
+    "E0007",
+    "E0008",
+    "E0009",
+    "E0010",
+    "E0011",
+    "E0012",
+    "E0017",
+    "E0019",
+    "E0020"
+  ],
+  "warning_event_ids": [
+    "E0004",
+    "E0005",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0016"
+  ],
+  "contradictory_event_ids": [
+    "E0004",
+    "E0010",
+    "E0013",
+    "E0014",
+    "E0015"
+  ],
+  "what_is_fact": [
+    "IXC gained 12.8% in 2025 and 34.0% in 2026 through 24 July, versus 18.0% and 8.8% for SPY.",
+    "Refiners led the cross-section in both windows; E&P lagged in 2025.",
+    "Current IXC is 54% integrated and 28% XOM/CVX.",
+    "LNG exports grew much faster than dry-gas production in 2025.",
+    "The Hormuz shock created exceptional outages and inventory draws, but EIA forecasts builds after Q3 2026."
+  ],
+  "what_is_inference": [
+    "The 2025 move was a downstream/integrated/infrastructure setup, not a broad oil shortage.",
+    "The January 2026 breakout broadened only after a physical geopolitical shock.",
+    "High-fracking exposure lagged because reinvestment elasticity and weak gas prices diluted scarcity, while conventional/refining assets captured the bottlenecks."
+  ],
+  "what_is_unproven": [
+    "Whether projected builds will be realized",
+    "Whether high crack spreads persist after flows normalize",
+    "Whether LNG volume growth raises producer-level gas returns",
+    "Whether offshore awards lift fleet-wide utilization"
+  ],
+  "next_validations": [
+    {
+      "condition": "Realized Q4 global/OECD inventories versus the EIA build forecast",
+      "expected_date/release": "Monthly and Q4 2026",
+      "source": "EIA/IEA/OPEC balances",
+      "interpretation": "Draws would extend scarcity; builds validate normalization."
+    },
+    {
+      "condition": "Refiner cracks, utilization and cash returns",
+      "expected_date/release": "Weekly products and quarterly earnings",
+      "source": "EIA and company filings",
+      "interpretation": "Tests the strongest subsection after crude normalizes."
+    },
+    {
+      "condition": "LNG exports versus dry-gas production and basis",
+      "expected_date/release": "Monthly",
+      "source": "EIA natural-gas balance",
+      "interpretation": "Determines whether LNG moves from infrastructure theme to gas-producer theme."
+    },
+    {
+      "condition": "Offshore backlog conversion and utilization",
+      "expected_date/release": "Quarterly",
+      "source": "Driller and subsea filings",
+      "interpretation": "Tests whether selective orders become a broad service cycle."
+    }
+  ],
+  "counter_conditions": [
+    {
+      "observable": "World inventory changes",
+      "threshold": "Several quarters of material builds",
+      "interpretation": "Breaks the crude-scarcity leg."
+    },
+    {
+      "observable": "3-2-1 cracks and product stocks",
+      "threshold": "Cracks normalize while capacity/import availability rises",
+      "interpretation": "Weakens refiner leadership."
+    },
+    {
+      "observable": "China imports and refinery runs",
+      "threshold": "Both remain structurally below prior demand path",
+      "interpretation": "Removes marginal demand support."
+    },
+    {
+      "observable": "Capital returns",
+      "threshold": "Broad distribution/buyback cuts or capex reacceleration",
+      "interpretation": "Shows the physical reset reached equity economics."
+    }
+  ],
+  "monitoring_calendar": [
+    "Weekly: EIA crude/product stocks, cracks and CFTC/ICE positioning",
+    "Monthly: global balance, China imports/runs, LNG exports, gas production and rigs",
+    "Quarterly: integrated/refiner cash returns, E&P capex and offshore backlog/utilization"
+  ],
+  "precedent": {
+    "case": "The 2022 Russia oil shock",
+    "broken_relationship": "The outage/security premium faded when policy releases, demand destruction and supply response loosened the balance; pure upstream leadership weakened first.",
+    "live_analogue": "The 2026 Hormuz shock again broadened energy equities after a selective setup.",
+    "similarities": [
+      "Geopolitical supply loss",
+      "Low inventories",
+      "Broadening from integrated/downstream into upstream and services"
+    ],
+    "differences": [
+      "IXC entered 2026 with refinery/LNG/country-specific leadership already established",
+      "Current outage magnitude was larger but explicitly linked to a restoration agreement",
+      "Refining capacity is lower and LNG throughput is higher than in 2022"
+    ]
+  },
+  "what_would_change_conclusion": "Realized multi-quarter global inventory builds accompanied by normalizing cracks, weak China runs and cuts to sector cash returns would reclassify the move from thesis stress to resolution."
+}

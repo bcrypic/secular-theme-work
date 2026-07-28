@@ -1,0 +1,13 @@
+{
+  "ticker": "URA",
+  "requested_start": "2021-09-04",
+  "requested_end": "2025-02-06",
+  "interval": "1d",
+  "source": "yfinance",
+  "retrieved_at_utc": "2026-07-24T02:11:10.583686+00:00",
+  "actual_start": "2021-09-07",
+  "actual_end": "2025-02-05",
+  "row_count": 858,
+  "return_price_column": "Adj Close",
+  "used_close_fallback": false
+}

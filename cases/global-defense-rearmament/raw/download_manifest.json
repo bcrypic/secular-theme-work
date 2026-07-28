@@ -1,0 +1,237 @@
+{
+  "retrieved_at": "2026-07-25T05:34:09.219951+00:00",
+  "requested_start": "2021-01-01",
+  "requested_end_exclusive": "2026-07-25",
+  "constituents": {
+    "LHX": {
+      "name": "L3Harris Technologies",
+      "currency": "USD",
+      "fx": null,
+      "scale": 1.0
+    },
+    "LMT": {
+      "name": "Lockheed Martin",
+      "currency": "USD",
+      "fx": null,
+      "scale": 1.0
+    },
+    "RTX": {
+      "name": "RTX",
+      "currency": "USD",
+      "fx": null,
+      "scale": 1.0
+    },
+    "GD": {
+      "name": "General Dynamics",
+      "currency": "USD",
+      "fx": null,
+      "scale": 1.0
+    },
+    "BA.L": {
+      "name": "BAE Systems",
+      "currency": "GBP",
+      "fx": "GBPUSD=X",
+      "scale": 0.01
+    },
+    "RHM.DE": {
+      "name": "Rheinmetall",
+      "currency": "EUR",
+      "fx": "EURUSD=X",
+      "scale": 1.0
+    },
+    "SAAB-B.ST": {
+      "name": "Saab",
+      "currency": "SEK",
+      "fx": "SEK=X",
+      "scale": 1.0
+    },
+    "HO.PA": {
+      "name": "Thales",
+      "currency": "EUR",
+      "fx": "EURUSD=X",
+      "scale": 1.0
+    },
+    "012450.KS": {
+      "name": "Hanwha Aerospace",
+      "currency": "KRW",
+      "fx": "KRW=X",
+      "scale": 1.0
+    },
+    "042660.KS": {
+      "name": "Hanwha Ocean",
+      "currency": "KRW",
+      "fx": "KRW=X",
+      "scale": 1.0
+    },
+    "7011.T": {
+      "name": "Mitsubishi Heavy Industries",
+      "currency": "JPY",
+      "fx": "JPY=X",
+      "scale": 1.0
+    }
+  },
+  "benchmark": "ACWI",
+  "raw_files": [
+    {
+      "symbol": "LHX",
+      "path": "raw/LHX.csv",
+      "sha256": "5aa9120f3ea516aa6d79673a3ae9b9d37fa95288b2f6cd2ae77a63242debd76c",
+      "rows": 1395,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "LMT",
+      "path": "raw/LMT.csv",
+      "sha256": "1834558ee549c447616374cd259fa73bffcee356f951127d1a9b46d2e4a130fe",
+      "rows": 1395,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "RTX",
+      "path": "raw/RTX.csv",
+      "sha256": "403ce74faca79e6e3ee4ab20ab51374008ad17b4c5a120702034e567cdb43c18",
+      "rows": 1395,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "GD",
+      "path": "raw/GD.csv",
+      "sha256": "ce13b7192eeb837c34b13a197be16f440577703de47ffbe5781d1c4c9260eee6",
+      "rows": 1395,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "BA.L",
+      "path": "raw/BA_L.csv",
+      "sha256": "d59a30b169c92cde1ac8edf3dacc478fbbe83e0906f04d21c1cceff173120585",
+      "rows": 1403,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "RHM.DE",
+      "path": "raw/RHM_DE.csv",
+      "sha256": "b9307c305b2aa5f1f5b431debce16473503a384c902d895037be33b48bdb4949",
+      "rows": 1417,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "SAAB-B.ST",
+      "path": "raw/SAAB-B_ST.csv",
+      "sha256": "a52cb76beb0772765cef36ceeadb1fffaddfbafaad12dad97f38c4c2f92d37dc",
+      "rows": 1397,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "HO.PA",
+      "path": "raw/HO_PA.csv",
+      "sha256": "61f000f381d2f7fe276a29d4b9f63e34f924105cc4f19002230ecfe787f83e58",
+      "rows": 1424,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "012450.KS",
+      "path": "raw/012450_KS.csv",
+      "sha256": "f155759ed7d49a19825b32afd27d22881e095ef25bff6c39fc09435483092cce",
+      "rows": 1359,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "042660.KS",
+      "path": "raw/042660_KS.csv",
+      "sha256": "6374b65f104edff931d53c81ff43b59118fd66aca816f4b55eb1aaccbdc077c4",
+      "rows": 1359,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "7011.T",
+      "path": "raw/7011_T.csv",
+      "sha256": "b3a1c4d0af48c0394d055c8bea3641320da6f514b89522d317d80aa09265c135",
+      "rows": 1359,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "path": "raw/EURUSD_X.csv",
+      "sha256": "e723638140fefbc88d771c48369883f159e81356d0026bdac9e26dcec67765ef",
+      "rows": 1446,
+      "first": "2021-01-01",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "path": "raw/GBPUSD_X.csv",
+      "sha256": "1fdd07886054d03ef2002f8de39525deaf190d4566b340372ec87a0e804ec578",
+      "rows": 1446,
+      "first": "2021-01-01",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "JPY=X",
+      "path": "raw/JPY_X.csv",
+      "sha256": "9bddfda52144ac812a5f3ffa0b26298eac2e17c383199dd6dfd2301ea9191171",
+      "rows": 1446,
+      "first": "2021-01-01",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "KRW=X",
+      "path": "raw/KRW_X.csv",
+      "sha256": "ea079ca41b60bd30b9bad1dc625e85ead74c59d76b57bee28f9acd3312a5d924",
+      "rows": 1446,
+      "first": "2021-01-01",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "SEK=X",
+      "path": "raw/SEK_X.csv",
+      "sha256": "1654ce1c9d7d7cc850804f4f5a06868418e0c119e0e808d136a032dbe43740df",
+      "rows": 1446,
+      "first": "2021-01-01",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    },
+    {
+      "symbol": "ACWI",
+      "path": "raw/ACWI.csv",
+      "sha256": "4c86112e1bf2ff5797c04a852f672b3ed622d9da208f5ce45871b3c4e542cd7f",
+      "rows": 1395,
+      "first": "2021-01-04",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T05:34:09.219951+00:00"
+    }
+  ],
+  "calendar": "Union of source trading dates; adjusted prices and FX forward-filled up to five days",
+  "currency_method": "Convert adjusted local prices to USD before returns; BA.L converted from GBp to GBP",
+  "weighting": "Equal weight rebalanced each available index date",
+  "limitations": [
+    "Non-synchronous market closes create timing noise in daily relative returns.",
+    "Forward-filled local prices can leave FX-only changes on local-market holidays.",
+    "Equal weighting is a research proxy, not a tradable total-return benchmark after taxes and costs."
+  ]
+}

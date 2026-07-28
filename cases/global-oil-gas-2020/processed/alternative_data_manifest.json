@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-07-25T18:48:26.359567+00:00",
+  "raw_files": [
+    {
+      "path": "raw/eia_us_crude_stocks.xls",
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+      "sha256": "52eb5f5464f417841f0070184263cc317338e88ef15823bda4088b7a98133805",
+      "bytes": 129536
+    },
+    {
+      "path": "raw/eia_brent_spot_daily.xls",
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
+      "sha256": "2ba293ce251c7ee75ae1e065b32f1eb4c0a5e50bd739cde98d0d58b381f7b9bf",
+      "bytes": 491008
+    },
+    {
+      "path": "raw/eia_wti_spot_daily.xls",
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
+      "sha256": "2c726982a2f11bd97231ff5d083ae58b658599b5acd180fbf442dca5f5932fac",
+      "bytes": 502784
+    },
+    {
+      "path": "raw/eia_us_rig_activity_monthly.xls",
+      "url": "https://www.eia.gov/dnav/ng/xls/NG_ENR_DRILL_S1_M.xls",
+      "sha256": "25bda8a5888f558545ed9b4f8f7425fcac0af5dc55c54b6936ea61d3a28456ff",
+      "bytes": 151040
+    },
+    {
+      "path": "raw/eia_steo_monthly.xlsx",
+      "url": "https://www.eia.gov/outlooks/steo/xls/steo_m.xlsx",
+      "sha256": "67741610f3bb74e011a55a40d9cb571f5ea9108a96ef7d144e65519abd72f490",
+      "bytes": 1094378
+    },
+    {
+      "path": "raw/eia_steo_chart_gallery.xlsx",
+      "url": "https://www.eia.gov/outlooks/steo/xls/chart-gallery.xlsx",
+      "sha256": "7030693a771246b6a75432c25c59d0b12f647b598220167270d16fdd1cde73ef",
+      "bytes": 1808182
+    },
+    {
+      "path": "raw/ice_cot_2020.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2020.csv",
+      "sha256": "67142ee5e67d9cb2e4a2680f42de5394690c0880a8f477ccbda0bbc732de468e",
+      "bytes": 400370
+    },
+    {
+      "path": "raw/ice_cot_2021.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2021.csv",
+      "sha256": "cd538f9c17f9d9d37b33da30501ea3f6ea2086d7749a974bc7eb145f7b1060e2",
+      "bytes": 358209
+    },
+    {
+      "path": "raw/ice_cot_2022.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2022.csv",
+      "sha256": "756075ed760fdefa0504bf56854548e843b5f5da2710ef07b881e473e7f924c7",
+      "bytes": 356908
+    },
+    {
+      "path": "raw/ice_cot_2023.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2023.csv",
+      "sha256": "bb1a3d3887392afeab23a7b9efc97b90f204d8d1701a2218f8a3a9b01e803582",
+      "bytes": 389193
+    },
+    {
+      "path": "raw/ice_cot_2024.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2024.csv",
+      "sha256": "9803282779cf537806fe8ca08d46b74db9763931bb06598affcfcc2b07c10f39",
+      "bytes": 398590
+    },
+    {
+      "path": "raw/ice_cot_2025.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2025.csv",
+      "sha256": "d7fbd09d29561b0249c44f2ce61f9197c6a0e876157e6291ff510cae34b0d00f",
+      "bytes": 391541
+    },
+    {
+      "path": "raw/ice_cot_2026.csv",
+      "url": "https://www.ice.com/publicdocs/futures/COTHist2026.csv",
+      "sha256": "f7b3337ba9f9b2ae56f085e20fefc700976036993616a839188034b3d7bfb178",
+      "bytes": 222245
+    }
+  ],
+  "latest": {
+    "wti_cot": [
+      {
+        "report_date_as_yyyy_mm_dd": "2026-07-21T00:00:00.000",
+        "market_and_exchange_names": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+        "open_interest_all": 1864487,
+        "m_money_positions_long_all": 187469,
+        "m_money_positions_short_all": 123490,
+        "m_money_positions_spread": 273264,
+        "prod_merc_positions_long": 673702,
+        "prod_merc_positions_short": 290352,
+        "date": "2026-07-21 00:00:00",
+        "managed_money_net": 63979,
+        "managed_money_net_pct_oi": 0.0343145326301551,
+        "producer_net": 383350,
+        "rolling_3y_percentile": 0.21794871794871795,
+        "rolling_3y_zscore": -0.7430407534476808
+      }
+    ],
+    "brent_cot": [
+      {
+        "date": "2026-07-21 00:00:00",
+        "Market_and_Exchange_Names": "ICE Brent Crude Futures - ICE Futures Europe",
+        "open_interest": 2672950,
+        "spec_long": 322915,
+        "spec_short": 134840,
+        "spec_net": 188075,
+        "spec_net_pct_oi": 0.07036233375109897,
+        "rolling_3y_percentile": 0.44871794871794873,
+        "rolling_3y_zscore": -0.12174813268298863
+      }
+    ],
+    "us_crude_inventory": [
+      {
+        "date": "2026-07-17 00:00:00",
+        "value": 411675,
+        "five_year_weekly_avg": 444364.0346153846,
+        "vs_five_year_avg": -32689.03461538459,
+        "yoy_change": -7318.0
+      }
+    ],
+    "oil_spot": [
+      {
+        "date": "2026-07-20 00:00:00",
+        "brent_spot": 86.99,
+        "wti_spot": 84.38,
+        "brent_wti_spread": 2.6099999999999994
+      }
+    ],
+    "steo_balance": [
+      {
+        "date": "2027-12-01 00:00:00",
+        "world_supply_mbd": 111.24936723,
+        "world_consumption_mbd": 106.46929467,
+        "china_consumption_mbd": 17.778251559,
+        "world_net_withdrawals_mbd": -4.7800725613,
+        "oecd_commercial_inventory_mmbbl": 3020.8271216,
+        "supply_less_consumption_mbd": 4.780072560000008,
+        "status": "EIA forecast"
+      }
+    ],
+    "china_proxy": [
+      {
+        "month": "2026-06-01 00:00:00",
+        "imports_mbd": 7.12,
+        "production_million_tonnes": 18.12,
+        "runs_million_tonnes": 51.24,
+        "days": 30,
+        "import_source": "GACC via Reuters",
+        "nbs_source": "https://www.stats.gov.cn/english/PressRelease/202607/t20260717_1964155.html",
+        "production_mbd": 4.42732,
+        "runs_mbd": 12.51964,
+        "apparent_crude_balance_mbd": -0.9723200000000016,
+        "proxy_limit": "Excludes crude exports, processing gains/losses, refinery coverage differences and other liquids; direction only."
+      }
+    ]
+  },
+  "positioning_method": "WTI uses CFTC disaggregated futures-only managed-money net; Brent uses ICE futures-only non-commercial net. Each is divided by open interest and scored versus a rolling 156-week history.",
+  "limitations": [
+    "CFTC and ICE trader taxonomies are not identical; compare percentiles within each contract, not raw levels across contracts.",
+    "COT is Tuesday positioning released later in the week and is not a real-time flow measure.",
+    "EIA weekly U.S. stocks are one region and can move with exports, refinery maintenance and SPR policy.",
+    "STEO observations after July 2026 are forecasts, not realized inventory data.",
+    "China publishes no complete timely strategic-plus-commercial crude inventory series; the apparent-balance proxy is directional and not a stock-level estimate."
+  ]
+}

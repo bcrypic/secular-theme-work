@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "global-oil-gas-2020",
+  "title": "Post-COVID Global Oil & Gas Equity Cycle",
+  "case_type": "live",
+  "archetype": "scarcity, capital-discipline and energy-security cycle",
+  "status": "active_with_forward_balance_warning",
+  "research_start": "2026-07-25",
+  "research_cutoff": "2026-07-25",
+  "boundary": {
+    "start": "2020-04-20",
+    "end": "2026-07-24",
+    "rationale": "Negative WTI and OPEC+ form the reset; the elected investable breakout is the 9 Nov 2020 vaccine shock."
+  },
+  "anchor": {
+    "symbol": "XLE",
+    "description": "State Street Energy Select Sector SPDR total-return proxy",
+    "exposure": "U.S. large-cap energy",
+    "gaps": "Underweights refiners, midstream, international producers and smaller E&Ps; supplemented with XOP and manual global names."
+  },
+  "benchmark": {
+    "symbol": "SPY",
+    "description": "S&P 500 ETF total-return proxy"
+  },
+  "price_method": {
+    "confirmation_rule": "The 9 November 2020 vaccine catalyst begins the elected window; confirmation is XLE's positive 20-session absolute and SPY-relative return after the catalyst.",
+    "response_windows": [
+      1,
+      10,
+      20
+    ],
+    "return_field": "Yahoo Finance adjusted close total-return proxy"
+  },
+  "breakout": {
+    "catalyst_event_id": "E0003",
+    "confirmation_date": "2020-11-09"
+  },
+  "current_phase": "late_validation_with_forward_balance_warning",
+  "confidence": "medium_high",
+  "hypotheses": {
+    "structural_driver": "The 2020 reset, restrained reinvestment and energy-security demand made hydrocarbon supply less elastic than recovering demand.",
+    "bottleneck": "Crude/product conversion, pipelines/LNG and quality/location constraints can remain scarce even when headline crude supply loosens.",
+    "monetization": "Capital discipline converts commodity and throughput economics into free cash flow, distributions and buybacks.",
+    "reflexive_loop": "Higher cash returns reward disciplined operators and lower their financing cost, reinforcing restraint and distributions rather than immediate volume growth.",
+    "competing": "Returns may mostly reflect low-base commodity normalization and geopolitical shocks rather than a durable secular rerating.",
+    "failure_mode": "Sustained global inventory builds and weak China demand force prices/margins below levels needed to preserve equity cash returns."
+  },
+  "continuation_question": "Can capital discipline and infrastructure/conversion scarcity preserve acceptable cash returns if restored supply and softer China demand push the global oil balance into sustained builds?",
+  "open_questions": [
+    "Will EIA's projected Q4 2026 and 2027 builds appear in realized OECD and floating stocks?",
+    "Does China resume imports because end demand/runs recover rather than merely to refill low-priced inventories?",
+    "Do refiners and midstream retain cash returns if crude prices normalize?",
+    "Does management reinvestment remain disciplined after the 2026 shock?"
+  ]
+}

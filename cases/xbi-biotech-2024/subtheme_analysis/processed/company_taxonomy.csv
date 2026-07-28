@@ -1,0 +1,153 @@
+ticker,therapeutic_area,maturity_bucket,identity_start,identity_continuity_full_cycle,return_since_current_identity,include_in_subtheme_analysis,classification_note
+ABBV,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,0.7653619160154796,True,Primary exposure only; multi-program companies may span other categories.
+ABSI,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,1.1869917533017742,True,Primary exposure only; multi-program companies may span other categories.
+ABUS,Infectious disease / vaccines,clinical-stage,2024-01-02,True,0.725868702055656,True,Primary exposure only; multi-program companies may span other categories.
+ACAD,Neuroscience,commercial / recurring revenue,2024-01-02,True,-0.19539859259182335,True,Primary exposure only; multi-program companies may span other categories.
+ACHV,Neuroscience,clinical-stage,2024-01-02,True,0.47961629817941986,True,Primary exposure only; multi-program companies may span other categories.
+ADMA,Infectious disease / vaccines,commercial / recurring revenue,2024-01-02,True,0.8395603372946796,True,Primary exposure only; multi-program companies may span other categories.
+AGIO,Hematology,commercial / recurring revenue,2024-01-02,True,0.5891370521479813,True,Primary exposure only; multi-program companies may span other categories.
+AKRO,Metabolic / cardiovascular / liver,clinical-stage,,False,,True,Primary exposure only; multi-program companies may span other categories.
+ALKS,Neuroscience,commercial / recurring revenue,2024-01-02,True,0.850803622202897,True,Primary exposure only; multi-program companies may span other categories.
+ALLO,Regenerative / cell therapy,clinical-stage,2024-01-02,True,-0.4972375386771589,True,Primary exposure only; multi-program companies may span other categories.
+ALNY,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,0.3786487474062483,True,Primary exposure only; multi-program companies may span other categories.
+ALT,Metabolic / cardiovascular / liver,clinical-stage,2024-01-02,True,-0.730038042719531,True,Primary exposure only; multi-program companies may span other categories.
+AMGN,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,0.3481494180392011,True,Primary exposure only; multi-program companies may span other categories.
+ANAB,Immunology / inflammation,clinical-stage,2024-01-02,True,2.7956219758197425,True,Primary exposure only; multi-program companies may span other categories.
+ANNX,Neuroscience,clinical-stage,2024-01-02,True,0.09504132719934244,True,Primary exposure only; multi-program companies may span other categories.
+APGE,Immunology / inflammation,clinical-stage,2024-01-02,True,3.709224602910557,True,Primary exposure only; multi-program companies may span other categories.
+ARDX,GI / renal,commercial / recurring revenue,2024-01-02,True,-0.15206612351894777,True,Primary exposure only; multi-program companies may span other categories.
+ARQT,Immunology / inflammation,commercial / recurring revenue,2024-01-02,True,6.96792985183363,True,Primary exposure only; multi-program companies may span other categories.
+ARWR,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,1.7984520522019358,True,Primary exposure only; multi-program companies may span other categories.
+AVBP,Oncology,clinical-stage,2024-01-26,False,0.5770000457763671,True,Primary exposure only; multi-program companies may span other categories.
+AVTX,Immunology / inflammation,clinical-stage,2024-01-02,True,1.0390356086221355,True,Primary exposure only; multi-program companies may span other categories.
+BBIO,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,1.0501853829668346,True,Primary exposure only; multi-program companies may span other categories.
+BBOT,Oncology,clinical-stage,2024-02-09,False,-0.14425901608321734,True,Primary exposure only; multi-program companies may span other categories.
+BCAX,Oncology,clinical-stage,2024-09-13,False,0.18453651102017332,True,Primary exposure only; multi-program companies may span other categories.
+BCRX,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,0.545304752746586,True,Primary exposure only; multi-program companies may span other categories.
+BEAM,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.05472455338746096,True,Primary exposure only; multi-program companies may span other categories.
+BHVN,Neuroscience,clinical-stage,2024-01-02,True,-0.6506081680919545,True,Primary exposure only; multi-program companies may span other categories.
+BIIB,Neuroscience,commercial / recurring revenue,2024-01-02,True,-0.2506069944316903,True,Primary exposure only; multi-program companies may span other categories.
+BMRN,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,-0.39959207445604084,True,Primary exposure only; multi-program companies may span other categories.
+BPMC,Oncology,clinical-stage,,False,,True,Primary exposure only; multi-program companies may span other categories.
+CABA,Immunology / inflammation,clinical-stage,2024-01-02,True,-0.8772563155532749,True,Primary exposure only; multi-program companies may span other categories.
+CADL,Oncology,clinical-stage,2024-01-02,True,5.799999539605517,True,Primary exposure only; multi-program companies may span other categories.
+CAPR,Rare / genetic medicine,clinical-stage,2024-01-02,True,2.8730469466681843,True,Primary exposure only; multi-program companies may span other categories.
+CATX,Ophthalmology,clinical-stage,2024-01-02,True,-0.26249998807907104,True,Primary exposure only; multi-program companies may span other categories.
+CDNA,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,2.1499164097243795,True,Primary exposure only; multi-program companies may span other categories.
+CELC,Oncology,clinical-stage,2024-01-02,True,4.976995800671224,True,Primary exposure only; multi-program companies may span other categories.
+CGEM,Oncology,clinical-stage,2024-01-02,True,0.6317280866537829,True,Primary exposure only; multi-program companies may span other categories.
+CGON,Oncology,clinical-stage,2024-01-25,False,0.913371166264979,True,Primary exposure only; multi-program companies may span other categories.
+CLDX,Immunology / inflammation,clinical-stage,2024-01-02,True,-0.12348432807000764,True,Primary exposure only; multi-program companies may span other categories.
+CMPX,Oncology,clinical-stage,2024-01-02,True,0.4324323366470293,True,Primary exposure only; multi-program companies may span other categories.
+COGT,Oncology,clinical-stage,2024-01-02,True,5.448718454240596,True,Primary exposure only; multi-program companies may span other categories.
+CRSP,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.2805025653060489,True,Primary exposure only; multi-program companies may span other categories.
+CRVS,Oncology,clinical-stage,2024-01-02,True,6.772727488239934,True,Primary exposure only; multi-program companies may span other categories.
+CTMX,Oncology,clinical-stage,2024-01-02,True,0.9704140893242936,True,Primary exposure only; multi-program companies may span other categories.
+CYTK,Metabolic / cardiovascular / liver,commercial / recurring revenue,2024-01-02,True,-0.026153168162207474,True,Primary exposure only; multi-program companies may span other categories.
+DMRA,Other / insufficiently classified,clinical-stage,2025-10-07,False,0.6277901758986277,True,Primary exposure only; multi-program companies may span other categories.
+DNLI,Neuroscience,clinical-stage,2024-01-02,True,0.09490419563209107,True,Primary exposure only; multi-program companies may span other categories.
+DNTH,Immunology / inflammation,clinical-stage,2024-01-02,True,8.151965297914952,True,Primary exposure only; multi-program companies may span other categories.
+DYN,Rare / genetic medicine,clinical-stage,2024-01-02,True,0.8292495116435528,True,Primary exposure only; multi-program companies may span other categories.
+EBS,Infectious disease / vaccines,commercial / recurring revenue,2024-01-02,True,1.8957529917160127,True,Primary exposure only; multi-program companies may span other categories.
+ERAS,Oncology,clinical-stage,2024-01-02,True,7.9124421532822655,True,Primary exposure only; multi-program companies may span other categories.
+ETNB,Metabolic / cardiovascular / liver,clinical-stage,,False,,True,Primary exposure only; multi-program companies may span other categories.
+EXEL,Oncology,commercial / recurring revenue,2024-01-02,True,1.3255328381187885,True,Primary exposure only; multi-program companies may span other categories.
+FDMT,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.5115294063792509,True,Primary exposure only; multi-program companies may span other categories.
+GERN,Hematology,commercial / recurring revenue,2024-01-02,True,-0.3224299174748666,True,Primary exposure only; multi-program companies may span other categories.
+GILD,Infectious disease / vaccines,commercial / recurring revenue,2024-01-02,True,0.7027403942849666,True,Primary exposure only; multi-program companies may span other categories.
+GLUE,Immunology / inflammation,clinical-stage,2024-01-02,True,3.033275049525092,True,Primary exposure only; multi-program companies may span other categories.
+GRAL,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-06-12,False,4.150805373082144,True,Primary exposure only; multi-program companies may span other categories.
+HALO,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,1.1620753585856298,True,Primary exposure only; multi-program companies may span other categories.
+IBRX,Oncology,commercial / recurring revenue,2024-01-02,True,0.4122138203430388,True,Primary exposure only; multi-program companies may span other categories.
+IDYA,Oncology,clinical-stage,2024-01-02,True,0.028676839481183825,True,Primary exposure only; multi-program companies may span other categories.
+IMMX,Oncology,clinical-stage,2024-01-02,True,0.4521452597074722,True,Primary exposure only; multi-program companies may span other categories.
+IMNM,Oncology,clinical-stage,2024-01-02,True,0.9990917140168987,True,Primary exposure only; multi-program companies may span other categories.
+IMVT,Immunology / inflammation,clinical-stage,2024-01-02,True,-0.04880407073088455,True,Primary exposure only; multi-program companies may span other categories.
+INBX,Pulmonary,clinical-stage,2024-05-29,False,5.796336142640388,True,Primary exposure only; multi-program companies may span other categories.
+INCY,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,0.7828878209678849,True,Primary exposure only; multi-program companies may span other categories.
+INSM,Pulmonary,commercial / recurring revenue,2024-01-02,True,2.5875084083558177,True,Primary exposure only; multi-program companies may span other categories.
+IONS,Rare / genetic medicine,clinical-stage,2024-01-02,True,0.05674295556285247,True,Primary exposure only; multi-program companies may span other categories.
+IOVA,Oncology,commercial / recurring revenue,2024-01-02,True,-0.36666668236500854,True,Primary exposure only; multi-program companies may span other categories.
+IRON,Hematology,clinical-stage,2024-01-02,True,0.27004857176851926,True,Primary exposure only; multi-program companies may span other categories.
+IRWD,GI / renal,commercial / recurring revenue,2024-01-02,True,-0.6946011274413217,True,Primary exposure only; multi-program companies may span other categories.
+JANX,Oncology,clinical-stage,2024-01-02,True,0.4264972426524676,True,Primary exposure only; multi-program companies may span other categories.
+JBIO,Other / insufficiently classified,clinical-stage,2025-05-02,False,0.5721155095265038,True,Primary exposure only; multi-program companies may span other categories.
+KOD,Ophthalmology,clinical-stage,2024-01-02,True,11.899370942338917,True,Primary exposure only; multi-program companies may span other categories.
+KRYS,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,1.62083868757562,True,Primary exposure only; multi-program companies may span other categories.
+KURA,Oncology,clinical-stage,2024-01-02,True,-0.3196614555442162,True,Primary exposure only; multi-program companies may span other categories.
+KYMR,Immunology / inflammation,clinical-stage,2024-01-02,True,3.3542404572941633,True,Primary exposure only; multi-program companies may span other categories.
+LXEO,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.6824005352408706,True,Primary exposure only; multi-program companies may span other categories.
+MDGL,Metabolic / cardiovascular / liver,commercial / recurring revenue,2024-01-02,True,1.3950893684390855,True,Primary exposure only; multi-program companies may span other categories.
+MDXG,Regenerative / cell therapy,commercial / recurring revenue,2024-01-02,True,-0.4752223412329155,True,Primary exposure only; multi-program companies may span other categories.
+MIRM,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,2.809460322002632,True,Primary exposure only; multi-program companies may span other categories.
+MLYS,Metabolic / cardiovascular / liver,clinical-stage,2024-01-02,True,2.1105989689770195,True,Primary exposure only; multi-program companies may span other categories.
+MNKD,Pulmonary,commercial / recurring revenue,2024-01-02,True,-0.007653053777012531,True,Primary exposure only; multi-program companies may span other categories.
+MPLT,Neuroscience,clinical-stage,2025-10-27,False,0.9209377998432104,True,Primary exposure only; multi-program companies may span other categories.
+MRNA,Infectious disease / vaccines,commercial / recurring revenue,2024-01-02,True,-0.4931555514865451,True,Primary exposure only; multi-program companies may span other categories.
+MYGN,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,-0.700000010038677,True,Primary exposure only; multi-program companies may span other categories.
+NBIX,Neuroscience,commercial / recurring revenue,2024-01-02,True,0.32202231492274414,True,Primary exposure only; multi-program companies may span other categories.
+NRIX,Immunology / inflammation,clinical-stage,2024-01-02,True,1.322896198712129,True,Primary exposure only; multi-program companies may span other categories.
+NTLA,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.6398442410324288,True,Primary exposure only; multi-program companies may span other categories.
+NTRA,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,3.274709468162679,True,Primary exposure only; multi-program companies may span other categories.
+NUVL,Oncology,clinical-stage,2024-01-02,True,0.6289093504598038,True,Primary exposure only; multi-program companies may span other categories.
+NVAX,Infectious disease / vaccines,commercial / recurring revenue,2024-01-02,True,0.5566599596631805,True,Primary exposure only; multi-program companies may span other categories.
+OCGN,Ophthalmology,clinical-stage,2024-01-02,True,0.9300911788023416,True,Primary exposure only; multi-program companies may span other categories.
+OLMA,Oncology,clinical-stage,2024-01-02,True,-0.14493807993194108,True,Primary exposure only; multi-program companies may span other categories.
+ORIC,Oncology,clinical-stage,2024-01-02,True,0.19146607595900877,True,Primary exposure only; multi-program companies may span other categories.
+ORKA,Immunology / inflammation,clinical-stage,2024-09-03,False,2.6058822332644,True,Primary exposure only; multi-program companies may span other categories.
+OVID,Neuroscience,clinical-stage,2024-01-02,True,-0.2771083904742009,True,Primary exposure only; multi-program companies may span other categories.
+PCVX,Infectious disease / vaccines,clinical-stage,2024-01-02,True,-0.11598346673561488,True,Primary exposure only; multi-program companies may span other categories.
+PGEN,Oncology,commercial / recurring revenue,2024-01-02,True,2.9290780801419554,True,Primary exposure only; multi-program companies may span other categories.
+PRAX,Neuroscience,clinical-stage,2024-01-02,True,14.425837310094465,True,Primary exposure only; multi-program companies may span other categories.
+PRME,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.6609589097020683,True,Primary exposure only; multi-program companies may span other categories.
+PRTA,Neuroscience,clinical-stage,2024-01-02,True,-0.7786715223056846,True,Primary exposure only; multi-program companies may span other categories.
+PTCT,Rare / genetic medicine,commercial / recurring revenue,2024-01-02,True,1.797788672852716,True,Primary exposure only; multi-program companies may span other categories.
+PTGX,Hematology,clinical-stage,2024-01-02,True,4.78266405783941,True,Primary exposure only; multi-program companies may span other categories.
+PURR,Other / insufficiently classified,clinical-stage,2025-12-03,False,0.6692307871004057,False,Position is not a biotechnology operating company.
+PVLA,Other / insufficiently classified,clinical-stage,2024-12-16,False,10.161730528653711,True,Primary exposure only; multi-program companies may span other categories.
+QURE,Rare / genetic medicine,clinical-stage,2024-01-02,True,4.68975487473116,True,Primary exposure only; multi-program companies may span other categories.
+RARE,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.4390699297310088,True,Primary exposure only; multi-program companies may span other categories.
+RCUS,Oncology,clinical-stage,2024-01-02,True,0.5106706850211495,True,Primary exposure only; multi-program companies may span other categories.
+REGN,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,-0.2737079014449625,True,Primary exposure only; multi-program companies may span other categories.
+REPL,Oncology,clinical-stage,2024-01-02,True,0.2064590479932471,True,Primary exposure only; multi-program companies may span other categories.
+RGNX,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.44111232744162987,True,Primary exposure only; multi-program companies may span other categories.
+RIGL,Hematology,commercial / recurring revenue,2024-01-02,True,1.5219177214239008,True,Primary exposure only; multi-program companies may span other categories.
+RLAY,Oncology,clinical-stage,2024-01-02,True,0.6102910914990007,True,Primary exposure only; multi-program companies may span other categories.
+ROIV,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,2.0925107748389293,True,Primary exposure only; multi-program companies may span other categories.
+RVMD,Oncology,clinical-stage,2024-01-02,True,5.68614959478131,True,Primary exposure only; multi-program companies may span other categories.
+RXRX,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,-0.6950354584231329,True,Primary exposure only; multi-program companies may span other categories.
+RYTM,Metabolic / cardiovascular / liver,commercial / recurring revenue,2024-01-02,True,1.274761826554434,True,Primary exposure only; multi-program companies may span other categories.
+SANA,Regenerative / cell therapy,clinical-stage,2024-01-02,True,-0.23571424192311619,True,Primary exposure only; multi-program companies may span other categories.
+SGMT,Metabolic / cardiovascular / liver,clinical-stage,2024-01-02,True,0.31519705989182145,True,Primary exposure only; multi-program companies may span other categories.
+SION,Rare / genetic medicine,clinical-stage,2025-02-07,False,0.7624000549316405,True,Primary exposure only; multi-program companies may span other categories.
+SLDB,Rare / genetic medicine,clinical-stage,2024-01-02,True,0.2768000030517579,True,Primary exposure only; multi-program companies may span other categories.
+SLS,Oncology,clinical-stage,2024-01-02,True,12.711111643873629,True,Primary exposure only; multi-program companies may span other categories.
+SMMT,Oncology,clinical-stage,2024-01-02,True,4.6742420253729735,True,Primary exposure only; multi-program companies may span other categories.
+SNDX,Oncology,commercial / recurring revenue,2024-01-02,True,-0.02973474417796229,True,Primary exposure only; multi-program companies may span other categories.
+SPRY,Immunology / inflammation,commercial / recurring revenue,2024-01-02,True,0.07526883190618316,True,Primary exposure only; multi-program companies may span other categories.
+SRPT,Rare / genetic medicine,clinical-stage,2024-01-02,True,-0.8349443897146467,True,Primary exposure only; multi-program companies may span other categories.
+SRRK,Rare / genetic medicine,clinical-stage,2024-01-02,True,1.8274285452706471,True,Primary exposure only; multi-program companies may span other categories.
+STOK,Rare / genetic medicine,clinical-stage,2024-01-02,True,4.059726782079158,True,Primary exposure only; multi-program companies may span other categories.
+SVRA,Pulmonary,clinical-stage,2024-01-02,True,0.31578950814191287,True,Primary exposure only; multi-program companies may span other categories.
+SYRE,Immunology / inflammation,clinical-stage,2024-01-02,True,3.6724298900074803,True,Primary exposure only; multi-program companies may span other categories.
+TGTX,Other / insufficiently classified,commercial / recurring revenue,2024-01-02,True,2.2570420785263448,True,Primary exposure only; multi-program companies may span other categories.
+TNGX,Oncology,clinical-stage,2024-01-02,True,1.7505012046111208,True,Primary exposure only; multi-program companies may span other categories.
+TRAX,Other / insufficiently classified,clinical-stage,2026-04-06,False,0.9810525994551809,False,When-issued security lacks a stable operating-company history for the selected window.
+TSHA,Rare / genetic medicine,clinical-stage,2024-01-02,True,2.4093566044733454,True,Primary exposure only; multi-program companies may span other categories.
+TVTX,GI / renal,commercial / recurring revenue,2024-01-02,True,4.928870064573524,True,Primary exposure only; multi-program companies may span other categories.
+TWST,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,1.6685913415180464,True,Primary exposure only; multi-program companies may span other categories.
+TYRA,Oncology,clinical-stage,2024-01-02,True,1.1937321453521927,True,Primary exposure only; multi-program companies may span other categories.
+UTHR,Pulmonary,commercial / recurring revenue,2024-01-02,True,1.329140158702141,True,Primary exposure only; multi-program companies may span other categories.
+VCEL,Regenerative / cell therapy,commercial / recurring revenue,2024-01-02,True,0.2915710394929427,True,Primary exposure only; multi-program companies may span other categories.
+VCYT,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-01-02,True,1.112408827515885,True,Primary exposure only; multi-program companies may span other categories.
+VERA,Immunology / inflammation,clinical-stage,2024-01-02,True,1.3286354435358505,True,Primary exposure only; multi-program companies may span other categories.
+VIR,Infectious disease / vaccines,clinical-stage,2024-01-02,True,-0.1113225547872726,True,Primary exposure only; multi-program companies may span other categories.
+VKTX,Metabolic / cardiovascular / liver,clinical-stage,2024-01-02,True,0.9359955175221999,True,Primary exposure only; multi-program companies may span other categories.
+VNDA,Neuroscience,commercial / recurring revenue,2024-01-02,True,0.18584074250719507,True,Primary exposure only; multi-program companies may span other categories.
+VOR,Regenerative / cell therapy,clinical-stage,2024-01-02,True,-0.5744394575876641,True,Primary exposure only; multi-program companies may span other categories.
+VRDN,Immunology / inflammation,clinical-stage,2024-01-02,True,-0.1382550380245091,True,Primary exposure only; multi-program companies may span other categories.
+VRNA,Pulmonary,clinical-stage,,False,,True,Primary exposure only; multi-program companies may span other categories.
+VRTX,Multi-therapeutic commercial,commercial / recurring revenue,2024-01-02,True,0.1513226548918769,True,Primary exposure only; multi-program companies may span other categories.
+VSTM,Oncology,clinical-stage,2024-01-02,True,-0.2554217245395678,True,Primary exposure only; multi-program companies may span other categories.
+XNCR,Oncology,clinical-stage,2024-01-02,True,-0.13238558471504547,True,Primary exposure only; multi-program companies may span other categories.
+ZBIO,Immunology / inflammation,clinical-stage,2024-09-13,False,0.7074380398046329,True,Primary exposure only; multi-program companies may span other categories.

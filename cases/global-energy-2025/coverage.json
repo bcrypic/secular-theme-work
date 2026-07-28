@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-25T20:01:28.888284+00:00",
+  "search_passes": [
+    {
+      "pass_id": "P01",
+      "type": "broad chronology",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "broad chronology",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 76,
+      "material_events_added": 10,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P02",
+      "type": "root-source backfill",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "root-source backfill",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 42,
+      "material_events_added": 5,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P03",
+      "type": "phase search",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "phase search",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 51,
+      "material_events_added": 3,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P04",
+      "type": "entity and subsector",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "entity and subsector",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 94,
+      "material_events_added": 2,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P05",
+      "type": "contradiction",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "contradiction",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 43,
+      "material_events_added": 3,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P06",
+      "type": "price inflection and pullbacks",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "price inflection and pullbacks",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 22,
+      "material_events_added": 2,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P07",
+      "type": "physical alternatives",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "physical alternatives",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 38,
+      "material_events_added": 4,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P08",
+      "type": "country and production model",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "country and production model",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 50,
+      "material_events_added": 2,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P09",
+      "type": "incremental saturation",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "incremental saturation",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 17,
+      "material_events_added": 0,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    },
+    {
+      "pass_id": "P10",
+      "type": "incremental saturation",
+      "run_at": "2026-07-25T20:01:28.888284+00:00",
+      "query_or_method": "incremental saturation",
+      "source_family": "all",
+      "time_window": "2024-2026",
+      "entities": "IXC constituents, satellites and physical counterparties",
+      "hypothesis_side": "both",
+      "results_reviewed": 16,
+      "material_events_added": 0,
+      "event_ids_added": "see events.csv",
+      "gaps": "see remaining_gaps"
+    }
+  ],
+  "matrix": [
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "macro_demand",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "setup_2024_2025",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "macro_demand",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "selective_leadership_2025",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "macro_demand",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "breakout_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "macro_demand",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "shock_validation_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "physical_market",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "policy_supply",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "macro_demand",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    },
+    {
+      "time_segment": "current_stress_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "notes": "Covered; limitations disclosed where no complete public inventory or historical holding file exists."
+    }
+  ],
+  "contradiction_search_complete": true,
+  "root_source_backfill_complete": true,
+  "consecutive_zero_material_passes": 2,
+  "remaining_gaps": [
+    "No historical IXC constituent/weight file, so current weights are not contribution weights.",
+    "No complete timely global or China strategic-plus-commercial crude inventory series.",
+    "Company taxonomies simplify diversified revenue and reserve mixes.",
+    "Comparable asset-level returns on incremental LNG, refinery and upstream capex are not disclosed across the universe."
+  ],
+  "confidence_impact": "High confidence in return hierarchy and root physical facts; medium confidence in exact IXC contribution attribution and China inventory direction."
+}

@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-07-25T18:57:18.351268+00:00",
+  "breakout": "2020-11-09",
+  "secondary_window": "2022-02-24",
+  "price_last_available": "2026-07-24",
+  "price_provider": "Yahoo Finance via yfinance",
+  "return_field": "adjusted close total-return proxy",
+  "official_holdings": {
+    "XLE": {
+      "path": "raw/xle_holdings.xlsx",
+      "sha256": "3b50cd4d8a4329d1d09617698beec5ba017a1e420f3898a9a4f4beef241d5d54"
+    },
+    "XOP": {
+      "path": "raw/xop_holdings.xlsx",
+      "sha256": "84ff6f2bff78909edd7be8d54e88c6ded623633e44a6454e3ec08e5fcdd4da8c"
+    }
+  },
+  "universe_count": 88,
+  "included_count": 80,
+  "fixed_cohort_count": 66,
+  "price_failures": [
+    "CHX",
+    "CTRA",
+    "VRN"
+  ],
+  "benchmark_returns": {
+    "XLE": 3.45816050781311,
+    "SPY": 1.2517404230188633
+  },
+  "limitations": [
+    "Current XLE/XOP holdings create survivorship and reconstitution bias; manual additions improve subsection coverage but do not reconstruct every historical constituent.",
+    "Adjusted prices approximate distributions but do not capture investor-specific MLP taxation.",
+    "Primary subsector labels simplify diversified business mixes and can change through mergers and asset sales.",
+    "Companies whose current identity began after the breakout are ranked separately."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "breakout_session": "2022-02-24",
+  "as_of": "2026-07-24",
+  "index_return": 4.2351016325167095,
+  "acwi_return": 0.7279769056996117,
+  "relative_return": 2.0296131940473803,
+  "annualized_return": 0.43772386809743025,
+  "annualized_volatility": 0.20341653763435494,
+  "sharpe_0rf": 1.8872683788017022,
+  "maximum_drawdown": -0.22703760683369223,
+  "constituents": 11,
+  "method": "Daily rebalanced equal weight of USD-converted adjusted-close returns"
+}

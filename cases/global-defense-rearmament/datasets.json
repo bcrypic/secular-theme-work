@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-25T05:27:33.495446+00:00",
+  "datasets": [
+    {
+      "dataset_id": "D0001",
+      "name": "Constituent and FX adjusted-price histories",
+      "provider": "Yahoo Finance via yfinance",
+      "source_url_or_path": "raw/download_manifest.json",
+      "retrieved_at": "2026-07-25T05:24:22.104375+00:00",
+      "raw_path": "raw/",
+      "processed_path": "processed/constituent_usd_adjusted_prices.csv",
+      "transformation": "Adjusted local prices converted to USD; BA.L pence converted to pounds; holidays forward-filled up to five days.",
+      "fields": [
+        "LHX",
+        "LMT",
+        "RTX",
+        "GD",
+        "BA.L",
+        "RHM.DE",
+        "SAAB-B.ST",
+        "HO.PA",
+        "012450.KS",
+        "042660.KS",
+        "7011.T"
+      ],
+      "units": "USD adjusted price",
+      "frequency": "daily",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2021-01-04",
+      "observation_end": "2026-07-24",
+      "release_or_vintage": "2026-07-25T05:24:22.104375+00:00",
+      "checks": {
+        "missingness": 0,
+        "duplicates": 0,
+        "ranges": "positive prices",
+        "revisions": "provider-adjusted history may revise",
+        "cross_check": "raw files and hashes in manifest"
+      },
+      "limitations": [
+        "Non-synchronous market closes create timing noise in daily relative returns.",
+        "Forward-filled local prices can leave FX-only changes on local-market holidays.",
+        "Equal weighting is a research proxy, not a tradable total-return benchmark after taxes and costs."
+      ]
+    },
+    {
+      "dataset_id": "D0002",
+      "name": "Global defense equal-weight USD index",
+      "provider": "Project calculation",
+      "source_url_or_path": "build_index.py",
+      "retrieved_at": "2026-07-25T05:24:22.104375+00:00",
+      "raw_path": "raw/",
+      "processed_path": "processed/global_defense_index.csv",
+      "transformation": "Arithmetic mean of constituent USD daily returns, rebalanced daily; compounded from 100.",
+      "fields": [
+        "Global_Defense_EW_USD",
+        "ACWI"
+      ],
+      "units": "index level",
+      "frequency": "daily",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2021-01-05",
+      "observation_end": "2026-07-24",
+      "release_or_vintage": "2026-07-25T05:24:22.104375+00:00",
+      "checks": {
+        "missingness": 0,
+        "duplicates": 0,
+        "ranges": "finite positive index",
+        "revisions": "rebuilds with provider history",
+        "cross_check": "constituent return decomposition retained"
+      },
+      "limitations": [
+        "Non-synchronous market closes create timing noise in daily relative returns.",
+        "Forward-filled local prices can leave FX-only changes on local-market holidays.",
+        "Equal weighting is a research proxy, not a tradable total-return benchmark after taxes and costs."
+      ]
+    },
+    {
+      "dataset_id": "D0003",
+      "name": "SIPRI Military Expenditure 2025",
+      "provider": "SIPRI",
+      "source_url_or_path": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025",
+      "retrieved_at": "2026-07-25T05:27:33.495446+00:00",
+      "raw_path": "external primary source",
+      "processed_path": "not transformed",
+      "transformation": "None; cited published aggregates.",
+      "fields": [
+        "military expenditure",
+        "real growth",
+        "military burden"
+      ],
+      "units": "constant USD and percent",
+      "frequency": "annual",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2016-01-01",
+      "observation_end": "2025-12-31",
+      "release_or_vintage": "2026-04-27",
+      "checks": {
+        "missingness": "provider managed",
+        "duplicates": "n/a",
+        "ranges": "provider managed",
+        "revisions": "replaces prior SIPRI vintages",
+        "cross_check": "NATO and EDA regional data"
+      },
+      "limitations": [
+        "Military expenditure includes non-procurement categories and is not company revenue."
+      ]
+    },
+    {
+      "dataset_id": "D0004",
+      "name": "EDA Defence Data 2025-2026",
+      "provider": "European Defence Agency",
+      "source_url_or_path": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026",
+      "retrieved_at": "2026-07-25T05:27:33.495446+00:00",
+      "raw_path": "external official source",
+      "processed_path": "not transformed",
+      "transformation": "None; cited published aggregates.",
+      "fields": [
+        "defence spending",
+        "equipment procurement",
+        "collaborative procurement"
+      ],
+      "units": "EUR and percent",
+      "frequency": "annual",
+      "currency": "EUR",
+      "geography": "EU27",
+      "observation_start": "2025-01-01",
+      "observation_end": "2026-12-31",
+      "release_or_vintage": "2026-07-16",
+      "checks": {
+        "missingness": "27 ministry reports",
+        "duplicates": "n/a",
+        "ranges": "provider managed",
+        "revisions": "2026 projected",
+        "cross_check": "NATO 2026 update"
+      },
+      "limitations": [
+        "2026 is projected; definitions differ from SIPRI and company order data."
+      ]
+    }
+  ]
+}

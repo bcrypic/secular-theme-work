@@ -1,0 +1,26 @@
+{
+  "asset_name": "^IXIC",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "ticker": "^IXIC",
+    "requested_start": "1995-01-01",
+    "requested_end": "2002-01-01",
+    "interval": "1d",
+    "source": "yfinance",
+    "retrieved_at_utc": "2026-07-24T00:14:42.324350+00:00",
+    "actual_start": "1995-01-03",
+    "actual_end": "2001-12-31",
+    "row_count": 1763,
+    "return_price_column": "Adj Close",
+    "used_close_fallback": false
+  },
+  "metrics": {
+    "observations": 1763,
+    "total_return": 1.622986,
+    "annualized_return": 0.147878,
+    "annualized_volatility": 0.303914,
+    "sharpe_ratio": 0.48658,
+    "maximum_drawdown": -0.718103
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

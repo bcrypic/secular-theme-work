@@ -1,0 +1,17 @@
+{
+  "asset_name": "china_rare_earths_trough_to_peak",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "anchor": "China rare-earths equal-weight basket",
+    "window_type": "cycle_trough_to_peak"
+  },
+  "metrics": {
+    "observations": 304,
+    "total_return": 12.457158,
+    "annualized_return": 7.688234,
+    "annualized_volatility": 0.679937,
+    "sharpe_ratio": 11.307281,
+    "maximum_drawdown": -0.204794
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

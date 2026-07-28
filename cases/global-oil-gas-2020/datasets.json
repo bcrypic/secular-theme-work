@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-25T19:28:12.165027+00:00",
+  "datasets": [
+    {
+      "dataset_id": "D0001",
+      "name": "Energy stock adjusted prices",
+      "provider": "Yahoo Finance via yfinance",
+      "source_url_or_path": "processed/stock_manifest.json",
+      "processed_path": "processed/stock_performance.csv",
+      "units": "adjusted-price return",
+      "frequency": "daily",
+      "observation_start": "2020-01-02",
+      "observation_end": "2026-07-24",
+      "limitations": [
+        "Current holdings create survivor bias",
+        "MLP tax effects excluded",
+        "Corporate identities separated where known"
+      ],
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "processed/stock_manifest.json",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      }
+    },
+    {
+      "dataset_id": "D0002",
+      "name": "WTI managed-money COT",
+      "provider": "CFTC",
+      "source_url_or_path": "https://publicreporting.cftc.gov/resource/72hh-3qpy",
+      "processed_path": "processed/cftc_wti_positioning.csv",
+      "units": "contracts and share of open interest",
+      "frequency": "weekly",
+      "observation_start": "2020-01-01",
+      "observation_end": "2026-07-21",
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "https://publicreporting.cftc.gov/resource/72hh-3qpy",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      },
+      "limitations": []
+    },
+    {
+      "dataset_id": "D0003",
+      "name": "ICE Brent managed-money COT",
+      "provider": "ICE",
+      "source_url_or_path": "https://www.ice.com/cot-report-links",
+      "processed_path": "processed/ice_brent_positioning.csv",
+      "units": "contracts and share of open interest",
+      "frequency": "weekly",
+      "observation_start": "2020-01-01",
+      "observation_end": "2026-07-21",
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "https://www.ice.com/cot-report-links",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      },
+      "limitations": []
+    },
+    {
+      "dataset_id": "D0004",
+      "name": "U.S. commercial crude inventory",
+      "provider": "U.S. EIA",
+      "source_url_or_path": "raw/eia_us_crude_stocks.xls",
+      "processed_path": "processed/eia_us_crude_inventory.csv",
+      "units": "thousand barrels",
+      "frequency": "weekly",
+      "observation_start": "2015-01-01",
+      "observation_end": "2026-07-17",
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "raw/eia_us_crude_stocks.xls",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      },
+      "limitations": []
+    },
+    {
+      "dataset_id": "D0005",
+      "name": "STEO world balance",
+      "provider": "U.S. EIA",
+      "source_url_or_path": "raw/eia_steo_monthly.xlsx",
+      "processed_path": "processed/eia_steo_world_balance.csv",
+      "units": "million barrels per day and million barrels",
+      "frequency": "monthly",
+      "observation_start": "2022-01-01",
+      "observation_end": "2027-12-01",
+      "limitations": [
+        "After June 2026 is forecast"
+      ],
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "raw/eia_steo_monthly.xlsx",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      }
+    },
+    {
+      "dataset_id": "D0006",
+      "name": "China apparent crude balance proxy",
+      "provider": "Project calculation from GACC/NBS",
+      "source_url_or_path": "processed/alternative_data_manifest.json",
+      "processed_path": "processed/china_apparent_crude_balance_proxy.csv",
+      "units": "million barrels per day",
+      "frequency": "monthly",
+      "observation_start": "2026-04-01",
+      "observation_end": "2026-06-01",
+      "limitations": [
+        "Directional only; China has no complete timely public strategic-plus-commercial crude stock series"
+      ],
+      "retrieved_at": "2026-07-25T19:28:12.165027+00:00",
+      "raw_path": "processed/alternative_data_manifest.json",
+      "transformation": "See the named build script and processed artifact.",
+      "fields": [
+        "see processed file"
+      ],
+      "currency": "not_applicable",
+      "geography": "global",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "reviewed",
+        "ranges": "reviewed",
+        "revisions": "provider history may revise",
+        "cross_check": "cross-checked against related official series"
+      }
+    }
+  ]
+}

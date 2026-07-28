@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "title": "Biotech Since 2024: A Selective Innovation Cycle",
+  "subtitle": "Fundamental ignition in 2024, an XBI breakout in 2025, and the test of whether proof and scarcity can keep attracting capital | XBI | 2021-2026",
+  "as_of": "2026-07-25",
+  "executive_thesis": "Biotechnology entered 2024 with reset expectations, improving R&D productivity, regulatory output and selective capital reopening. The fundamental cycle ignited as validated biology and scarce manufacturing capacity attracted strategic money, but XBI's first recovery failed. The durable market breakout came only in August 2025, after approvals and premium acquisitions showed that large pharma would pay for external growth and lower-rate expectations reduced the financing hurdle.",
+  "current_judgment": "The cycle remains active but selective: XBI is up 68.2% from the elected breakout, approval throughput remains productive, sector revenue and strategic M&A have strengthened, and a looming patent cliff sustains buyer urgency. Yet this is not broad 2020-2021-style beta. Venture rounds and IPO access remain narrow, while pricing policy, binary safety failures and capacity constraints can prevent proof from becoming returns. The next validation is successful commercial conversion and financing for the next evidence-rich cohort\u2014not another premium acquisition alone.",
+  "snapshot": [
+    {
+      "label": "Requested window",
+      "value": "2 Jan. 2024\u201325 Jul. 2026"
+    },
+    {
+      "label": "Elected breakout",
+      "value": "22 Aug. 2025"
+    },
+    {
+      "label": "XBI since 2024",
+      "value": "69.8%"
+    },
+    {
+      "label": "SPY since 2024",
+      "value": "60.9%"
+    },
+    {
+      "label": "XBI since breakout",
+      "value": "68.2%"
+    },
+    {
+      "label": "SPY since breakout",
+      "value": "15.7%"
+    },
+    {
+      "label": "Maximum drawdown",
+      "value": "-33.0%"
+    },
+    {
+      "label": "Current drawdown",
+      "value": "-7.3%"
+    }
+  ],
+  "causal_spine": [
+    {
+      "event_id": "E0001",
+      "implication": "The 2021-2023 bust reset valuation, expectations and access to capital."
+    },
+    {
+      "event_id": "E0002",
+      "implication": "The first CRISPR approval proved frontier science could become a product."
+    },
+    {
+      "event_id": "E0004",
+      "implication": "The IPO window reopened\u2014but only for selected late-stage assets."
+    },
+    {
+      "event_id": "E0029",
+      "implication": "Catalent showed that bottlenecked manufacturing capacity could carry strategic value."
+    },
+    {
+      "event_id": "E0010",
+      "implication": "A 33% drawdown proved the 2024 recovery was not durable."
+    },
+    {
+      "event_id": "E0014",
+      "implication": "Verona demonstrated the approval-to-launch-to-acquisition monetization path."
+    },
+    {
+      "event_id": "E0017",
+      "implication": "Lower-rate signaling converted accumulated biotech evidence into the elected breakout."
+    },
+    {
+      "event_id": "E0019",
+      "implication": "Roche paid a large premium for a phase-3 asset, validating pre-commercial scarcity."
+    },
+    {
+      "event_id": "E0023",
+      "implication": "Private financing remained narrow even as public prices and M&A improved."
+    },
+    {
+      "event_id": "E0025",
+      "implication": "GSK's $10.6 billion deal shows strategic demand remains live in 2026."
+    },
+    {
+      "event_id": "E0031",
+      "implication": "Revenue and M&A validate the top tier while venture funding remains bifurcated."
+    },
+    {
+      "event_id": "E0028",
+      "implication": "Price still confirms continuation, but the burden of proof has shifted to breadth."
+    }
+  ],
+  "mechanism_audit": [
+    {
+      "layer": "Enabler",
+      "evidence": "Reset expectations, first CRISPR approval, improved trial activity and expected rate relief [E0001-E0003,E0030].",
+      "establishes": "A lower starting bar plus credible science, operational throughput and a possible financing release.",
+      "does_not_establish": "Broad capital access or product economics."
+    },
+    {
+      "layer": "Observed demand",
+      "evidence": "A $300 billion patent cliff creates buyer urgency; large pharma acquired Blueprint, Verona, 89bio, Akero and Nuvalent [E0013-E0014,E0019,E0021,E0025,E0032].",
+      "establishes": "Persistent strategic demand for differentiated external growth.",
+      "does_not_establish": "Demand for early-stage or undifferentiated programs."
+    },
+    {
+      "layer": "Economic validation",
+      "evidence": "Approved products, late-stage assets and Catalent capacity attracted $3.5-$16.5 billion transactions; EY reported $232 billion of 2025 biotech revenue [E0029,E0014,E0019,E0025,E0031].",
+      "establishes": "Clinical de-risking and bottlenecked capacity can create monetizable scarcity value.",
+      "does_not_establish": "Adequate buyer returns or median-company profitability."
+    },
+    {
+      "layer": "Capital response",
+      "evidence": "CG Oncology raised $380 million and 2024 funding improved, but 2025 venture rounds fell 25.2% and later-stage concentration persisted [E0004,E0008,E0030,E0023,E0031].",
+      "establishes": "Capital reopened selectively, not broadly.",
+      "does_not_establish": "Sustainable funding for the next cohort."
+    },
+    {
+      "layer": "Incremental return test",
+      "evidence": "The necessary evidence is launch revenue, payer access, gross margin, capacity utilization, cash runway and buyer economics after acquisitions.",
+      "establishes": "Why approvals, capacity scarcity and deal value are partial evidence only.",
+      "does_not_establish": "That current XBI expectations are supported at the constituent level."
+    },
+    {
+      "layer": "Counter-condition",
+      "evidence": "MFN pricing, NIH/FDA disruption, Sarepta safety action and weak private funding [E0011-E0012,E0015,E0020,E0023-E0024].",
+      "establishes": "Policy, safety and financing can break the feedback loop.",
+      "does_not_establish": "A broad end while approvals, M&A and relative price remain strong."
+    }
+  ],
+  "decision_card": {},
+  "chart": {
+    "title": "Price Confirmation: Fundamental Ignition, Failed Recovery and Breakout",
+    "path": "processed/xbi_price_chart.svg",
+    "methodology": "XBI and SPY adjusted closes normalized to 100 on 2 January 2024. Breakout requires a new 126-session XBI high and positive 20-session relative performance; 22 August 2025 is the first qualifying session after the 2025 reset.",
+    "annotation_event_ids": [
+      "E0010",
+      "E0017"
+    ]
+  },
+  "key_event_ids": [
+    "E0001",
+    "E0002",
+    "E0003",
+    "E0004",
+    "E0029",
+    "E0005",
+    "E0006",
+    "E0007",
+    "E0008",
+    "E0030",
+    "E0010",
+    "E0011",
+    "E0012",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0016",
+    "E0017",
+    "E0018",
+    "E0019",
+    "E0020",
+    "E0021",
+    "E0022",
+    "E0023",
+    "E0024",
+    "E0032",
+    "E0025",
+    "E0031",
+    "E0026",
+    "E0027",
+    "E0028"
+  ],
+  "source_ids": [
+    "S0001",
+    "S0002",
+    "S0003",
+    "S0004",
+    "S0005",
+    "S0006",
+    "S0007",
+    "S0008",
+    "S0009",
+    "S0010",
+    "S0011",
+    "S0012",
+    "S0013",
+    "S0014",
+    "S0015",
+    "S0016",
+    "S0017",
+    "S0018",
+    "S0019",
+    "S0020",
+    "S0021",
+    "S0022",
+    "S0023",
+    "S0024",
+    "S0025",
+    "S0026",
+    "S0027",
+    "S0028",
+    "S0029",
+    "S0030",
+    "S0031",
+    "S0032",
+    "S0033",
+    "S0034",
+    "S0035",
+    "S0036",
+    "S0037"
+  ],
+  "limitations": [
+    "XBI is modified equal weighted and reconstituted; current holdings are not the historical basket.",
+    "Acquired winners leave the index, while quarterly rebalancing can add to laggards.",
+    "Approval and transaction counts do not measure commercial returns.",
+    "Private financing datasets are incomplete and definitions differ.",
+    "EY, IQVIA, S&P Global, Dealogic and Financial Times financing or M&A totals use different universes and are not combined into one time series.",
+    "XBI does not directly capture large-pharma buyers or manufacturing providers such as Catalent, so strategic demand and capacity scarcity require separate evidence.",
+    "The final available market close is 23 July 2026 although the research cutoff is 25 July."
+  ]
+}

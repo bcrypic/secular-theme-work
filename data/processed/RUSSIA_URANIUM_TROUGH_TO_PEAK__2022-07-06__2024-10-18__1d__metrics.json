@@ -1,0 +1,17 @@
+{
+  "asset_name": "russia_uranium_trough_to_peak",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "anchor": "URA",
+    "window_type": "cycle_trough_to_peak"
+  },
+  "metrics": {
+    "observations": 577,
+    "total_return": 0.973699,
+    "annualized_return": 0.346435,
+    "annualized_volatility": 0.360316,
+    "sharpe_ratio": 0.961475,
+    "maximum_drawdown": -0.301417
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

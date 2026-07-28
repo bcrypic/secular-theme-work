@@ -1,0 +1,32 @@
+# Anchor assets are the complete initial asset-level scope of the project.
+# `NEO CN` is downloaded from Yahoo Finance as `NEO.TO`.
+themes:
+  dotcom_infrastructure:
+    anchor_asset: "^IXIC"
+    benchmark: "^GSPC"
+    analysis_start: "1995-01-01"
+    analysis_end: "2001-12-31"
+  ai_compute:
+    anchor_asset: "SMH"
+    benchmark: "^GSPC"
+    analysis_start: "2022-01-01"
+    analysis_end: ""
+  russia_uranium:
+    anchor_asset: "URA"
+    anchor_asset_note: "URA is the designated broad uranium-equity proxy; it is not Russia-specific."
+    benchmark: "^GSPC"
+    analysis_start: "2022-01-01"
+    analysis_end: "2024-12-31"
+  china_rare_earths:
+    anchor_asset: "china_rare_earths_equal_weighted"
+    construction: "Daily rebalanced equal-weight return index"
+    start_date_note: "The index begins when all five components have price history."
+    components:
+      - "MP"
+      - "USAR"
+      - "UAMY"
+      - "NEO.TO"
+      - "TMC"
+    benchmark: "^GSPC"
+    analysis_start: "2024-01-01"
+    analysis_end: ""

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "case-study-yfinance": {
+      "command": "/Users/brandon/Desktop/Vigil AI/case study/.venv/bin/python",
+      "args": ["-m", "case_study_mcp.server"]
+    }
+  }
+}

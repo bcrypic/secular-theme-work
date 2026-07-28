@@ -1,0 +1,17 @@
+{
+  "asset_name": "dotcom_infrastructure_breakout_to_peak",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "anchor": "^IXIC",
+    "window_type": "price_confirmed_breakout_to_peak"
+  },
+  "metrics": {
+    "observations": 1159,
+    "total_return": 4.023003,
+    "annualized_return": 0.420827,
+    "annualized_volatility": 0.227914,
+    "sharpe_ratio": 1.846428,
+    "maximum_drawdown": -0.29546
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

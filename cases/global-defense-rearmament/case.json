@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "global-defense-rearmament",
+  "title": "Global Defense Rearmament",
+  "case_type": "live",
+  "archetype": "geopolitical-policy procurement and industrial-capacity cycle",
+  "status": "active_with_execution_and_expectations_stress",
+  "research_start": "2026-07-24",
+  "research_cutoff": "2026-07-24",
+  "boundary": {
+    "start": "2014-09-05",
+    "end": "2026-07-24",
+    "rationale": "The 2014 NATO pledge is the policy precondition; the investable cycle begins with Russia's 24 February 2022 invasion and remains active at the cutoff."
+  },
+  "anchor": {
+    "symbol": "GLOBAL_DEFENSE_EW_USD",
+    "description": "Daily-rebalanced equal-weight USD return index of 11 global defence-related equities",
+    "exposure": "US and European primes plus Korean and Japanese land, naval, aerospace and defence-industrial beneficiaries",
+    "gaps": "Not pure defence: RTX, MHI, Hanwha Ocean and others contain commercial businesses; excludes private firms, smaller specialists, China, Russia, Israel and several major listed European peers."
+  },
+  "benchmark": {
+    "symbol": "ACWI",
+    "description": "iShares MSCI ACWI ETF, USD adjusted close"
+  },
+  "price_method": {
+    "confirmation_rule": "First session after the fundamental catalyst at a new 126-session high with positive 20-session performance relative to ACWI",
+    "response_windows": [
+      1,
+      10,
+      20
+    ],
+    "return_field": "USD-converted adjusted close; daily equal weight"
+  },
+  "hypotheses": {
+    "structural_driver": "The end of the post-Cold War peace dividend is raising the required stock of military capability across Europe and Asia.",
+    "bottleneck": "Industrial capacity, skilled labor, explosives/propellants, electronics, interoperability and long procurement lead times constrain delivery.",
+    "monetization": "National budgets and alliance targets must become funded contracts, backlog revenue, margins and cash flow for the selected suppliers.",
+    "reflexive_loop": "Rising threat perception and supplier performance increase political willingness to fund capacity; stronger backlogs and equity values lower financing friction and accelerate expansion.",
+    "competing": "A large portion of the rally may reflect one-time repricing and valuation expansion rather than durable upward earnings revisions.",
+    "failure_mode": "Fiscal or geopolitical policy reversal, demand fragmentation, program cancellations, and execution delays prevent backlog from converting into acceptable cash returns."
+  },
+  "breakout": {
+    "catalyst_event_id": "E0002",
+    "confirmation_date": "2022-02-24"
+  },
+  "current_phase": "validation_with_execution_and_expectations_stress",
+  "confidence": "medium_high",
+  "open_questions": [
+    "Will the 2025 NATO pledge translate into funded equipment plans rather than broad security classifications?",
+    "Can primes convert record backlogs into revenue, margins and free cash flow without repeated delays or fixed-price losses?",
+    "Will European collaborative procurement rise enough to reduce fragmentation and lead times?",
+    "How much of the post-2022 return reflects durable earnings growth versus valuation expansion?"
+  ],
+  "continuation_question": "Will multi-year defence commitments keep converting into funded equipment contracts, profitable backlog revenue and cash flow quickly enough to support expectations despite fiscal constraints and execution delays?"
+}

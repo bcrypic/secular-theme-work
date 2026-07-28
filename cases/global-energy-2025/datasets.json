@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-25T20:01:28.888284+00:00",
+  "datasets": [
+    {
+      "dataset_id": "D0001",
+      "name": "IXC holdings and taxonomy",
+      "provider": "BlackRock plus project classification",
+      "source_url_or_path": "raw/ixc_holdings.csv",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "raw/ixc_holdings.csv",
+      "processed_path": "processed/company_taxonomy.csv",
+      "transformation": "Current holdings joined to commodity, value-chain, production-model, fracking and geography labels.",
+      "fields": [
+        "company and weight fields"
+      ],
+      "units": "percent",
+      "frequency": "point-in-time",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2026-07-23",
+      "observation_end": "2026-07-23",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    },
+    {
+      "dataset_id": "D0002",
+      "name": "USD adjusted stock cross-section",
+      "provider": "Yahoo Finance via yfinance",
+      "source_url_or_path": "processed/cross_section_manifest.json",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "processed/cross_section_manifest.json",
+      "processed_path": "processed/company_cross_section.csv",
+      "transformation": "Local adjusted closes converted to USD; 2025 and 2026 windows calculated.",
+      "fields": [
+        "returns and drawdowns"
+      ],
+      "units": "return",
+      "frequency": "daily",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2024-12-20",
+      "observation_end": "2026-07-24",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    },
+    {
+      "dataset_id": "D0003",
+      "name": "Cross-section group results",
+      "provider": "Project calculation",
+      "source_url_or_path": "processed/company_cross_section.csv",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "processed/company_cross_section.csv",
+      "processed_path": "processed/group_performance.csv",
+      "transformation": "Median, mean, breadth and current-weight composition proxy by taxonomy dimension.",
+      "fields": [
+        "group return fields"
+      ],
+      "units": "return",
+      "frequency": "window",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2025-01-02",
+      "observation_end": "2026-07-24",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    },
+    {
+      "dataset_id": "D0004",
+      "name": "3-2-1 crack proxy",
+      "provider": "FRED / EIA",
+      "source_url_or_path": "raw/fred_crack_inputs.csv",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "raw/fred_crack_inputs.csv",
+      "processed_path": "processed/fred_321_crack_proxy.csv",
+      "transformation": "Two gasoline barrels plus one heating-oil barrel less three WTI barrels, divided by three.",
+      "fields": [
+        "DCOILWTICO",
+        "DGASNYH",
+        "DHOILNYH"
+      ],
+      "units": "USD/bbl",
+      "frequency": "daily",
+      "currency": "USD",
+      "geography": "United States",
+      "observation_start": "2024-12-20",
+      "observation_end": "2026-07-24",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    },
+    {
+      "dataset_id": "D0005",
+      "name": "U.S. LNG exports and dry gas production",
+      "provider": "U.S. EIA STEO",
+      "source_url_or_path": "raw/eia_steo_monthly.xlsx",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "raw/eia_steo_monthly.xlsx",
+      "processed_path": "processed/eia_steo_us_gas_lng.csv",
+      "transformation": "Extracted NGEXPUS_LNG and NGPRPUS from table 5a.",
+      "fields": [
+        "Bcf/d"
+      ],
+      "units": "Bcf/d",
+      "frequency": "monthly",
+      "currency": "n/a",
+      "geography": "United States",
+      "observation_start": "2025-01-01",
+      "observation_end": "2026-12-01",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    },
+    {
+      "dataset_id": "D0006",
+      "name": "Physical market dashboard",
+      "provider": "EIA/CFTC/ICE/NBS",
+      "source_url_or_path": "raw official inputs",
+      "retrieved_at": "2026-07-25T20:01:28.888284+00:00",
+      "raw_path": "raw official inputs",
+      "processed_path": "processed/physical_summary.json",
+      "transformation": "Combined positioning, inventories, world balance, China proxy and rigs with explicit vintages.",
+      "fields": [
+        "physical summary fields"
+      ],
+      "units": "mixed",
+      "frequency": "mixed",
+      "currency": "n/a",
+      "geography": "global",
+      "observation_start": "2025-01-01",
+      "observation_end": "2027-12-01",
+      "release_or_vintage": "2026-07-25 research vintage",
+      "checks": {
+        "missingness": "reviewed",
+        "duplicates": "none in keys",
+        "ranges": "reviewed",
+        "revisions": "provider histories and STEO can revise",
+        "cross_check": "cross-checked across price and physical proxies"
+      },
+      "limitations": [
+        "See report and source ledger."
+      ]
+    }
+  ]
+}

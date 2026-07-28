@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-07-25T19:59:30.642730+00:00",
+  "start": "2025-01-02",
+  "cutoff": "2026-07-24",
+  "breakout_window_start": "2026-01-02",
+  "anchor": "IXC",
+  "benchmark": "SPY",
+  "ixc_holdings_as_of": "2026-07-23",
+  "ixc_holdings_sha256": "1087c940b95e0e4b9976f35cc29aa905b99fe6267b76089e96e3c1e11a5c4f9a",
+  "universe_count": 74,
+  "ixc_members": 50,
+  "satellites": 24,
+  "taxonomy_complete": 74,
+  "price_failures": [],
+  "method": "Local adjusted closes converted to USD using daily Yahoo FX. GBP-listed prices are converted from pence before FX. Group results use medians/means; current IXC weights are only a composition proxy, not historical contribution weights.",
+  "limitations": [
+    "Current IXC holdings introduce survivorship and end-weight bias; they are not historical contribution weights.",
+    "Satellite expressions are deliberately outside IXC and are not used to reconstruct IXC returns.",
+    "Taxonomy assigns one primary label to diversified companies and therefore simplifies mixed exposures.",
+    "Yahoo adjusted prices and FX can revise and non-synchronous global closes create small timing differences."
+  ]
+}

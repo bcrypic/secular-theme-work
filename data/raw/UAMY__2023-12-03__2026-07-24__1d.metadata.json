@@ -1,0 +1,13 @@
+{
+  "ticker": "UAMY",
+  "requested_start": "2023-12-03",
+  "requested_end": "2026-07-24",
+  "interval": "1d",
+  "source": "yfinance",
+  "retrieved_at_utc": "2026-07-24T04:31:56.661159+00:00",
+  "actual_start": "2023-12-04",
+  "actual_end": "2026-07-23",
+  "row_count": 660,
+  "return_price_column": "Adj Close",
+  "used_close_fallback": false
+}

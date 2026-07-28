@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "title": "Global Energy Since 2025",
+  "subtitle": "How downstream scarcity, LNG throughput, country mix and the 2026 oil shock shaped IXC",
+  "as_of": "2026-07-25",
+  "executive_thesis": "The global-energy move began selectively in 2025: refiners, European integrateds and Canadian long-life/infrastructure exposures outperformed even while crude and U.S. E&P lagged. IXC only became a broad relative trade in January 2026, before the Hormuz closure converted that rerating into a physical oil shock. The theme remains active, but continuation now depends on whether downstream, LNG/infrastructure and conventional cash returns survive supply restoration.",
+  "current_judgment": "Validation with supply-restoration stress. Low inventories, elevated cracks and non-crowded positioning argue against a completed end; projected Q4/2027 builds and weak China runs make the outage premium the key risk.",
+  "snapshot": [
+    {
+      "label": "2025 setup",
+      "value": "IXC +12.8%; refiners +26.9% median"
+    },
+    {
+      "label": "2026 breakout",
+      "value": "IXC +34.0% vs SPY +8.8%"
+    },
+    {
+      "label": "Anchor concentration",
+      "value": "54% integrated; XOM/CVX 28%"
+    },
+    {
+      "label": "Best core expression",
+      "value": "Refiners +151.9% median, 2025-current"
+    },
+    {
+      "label": "Fracking split",
+      "value": "High exposure +19.3% vs low +60.8% median"
+    },
+    {
+      "label": "Current phase",
+      "value": "Supply-restoration stress"
+    }
+  ],
+  "causal_spine": [
+    {
+      "event_id": "E0001",
+      "implication": "LNG commissioning created structural gas throughput demand before broad energy leadership."
+    },
+    {
+      "event_id": "E0006",
+      "implication": "Refinery closures made downstream conversion the first investable bottleneck."
+    },
+    {
+      "event_id": "E0007",
+      "implication": "Paid Trans Mountain utilization validated Canada's long-life/infrastructure setup."
+    },
+    {
+      "event_id": "E0009",
+      "implication": "IXC confirmed broad absolute and relative breakout in January 2026."
+    },
+    {
+      "event_id": "E0011",
+      "implication": "Hormuz closure supplied the physical catalyst that broadened oil and services."
+    },
+    {
+      "event_id": "E0012",
+      "implication": "Exceptional outages and draws validated the shock."
+    },
+    {
+      "event_id": "E0015",
+      "implication": "Projected builds define the live continuation test."
+    },
+    {
+      "event_id": "E0018",
+      "implication": "Positioning is not euphoric; the burden remains on realized fundamentals."
+    }
+  ],
+  "mechanism_audit": [
+    {
+      "layer": "Enabler",
+      "evidence": "Refinery closures, LNG ramps and Trans Mountain capacity",
+      "establishes": "Distinct monetizable bottlenecks existed before crude broke out",
+      "does_not_establish": "That all energy equities benefit equally"
+    },
+    {
+      "layer": "Observed demand",
+      "evidence": "LNG exports +37% and TMX 82% utilization/99% committed use",
+      "establishes": "Infrastructure capacity was absorbed",
+      "does_not_establish": "High gas-producer or asset-level ROIC"
+    },
+    {
+      "layer": "Economic validation",
+      "evidence": "Refiners +27% median in 2025; crack proxy rose sharply in 2026",
+      "establishes": "Conversion scarcity reached equity economics",
+      "does_not_establish": "Permanent margins"
+    },
+    {
+      "layer": "Capital/supply response",
+      "evidence": "OPEC+ accelerated 2025 supply then paused; gas production rose 7%",
+      "establishes": "Supply elasticity differed by commodity and geography",
+      "does_not_establish": "Future compliance or productivity"
+    },
+    {
+      "layer": "Return test",
+      "evidence": "Integrated/conventional and low-fracking names beat high-fracking E&P",
+      "establishes": "Asset duration and reinvestment needs mattered",
+      "does_not_establish": "Causal attribution for every stock"
+    },
+    {
+      "layer": "Counter-condition",
+      "evidence": "Hormuz MOU, weak China runs and forecast builds",
+      "establishes": "The outage premium can reverse",
+      "does_not_establish": "That resolution has occurred"
+    }
+  ],
+  "decision_card": {
+    "question": "Can downstream, LNG/infrastructure and long-cycle conventional cash returns remain strong after the Hormuz outage premium fades and the global crude balance moves toward supply restoration?",
+    "support": [
+      "Low current stocks",
+      "Elevated crack proxy",
+      "LNG volume growth",
+      "Non-crowded COT"
+    ],
+    "warnings": [
+      "Projected builds",
+      "China run collapse",
+      "Unrecovered IXC drawdown"
+    ],
+    "break_condition": "Realized multi-quarter global inventory builds accompanied by normalizing cracks, weak China runs and cuts to sector cash returns would reclassify the move from thesis stress to resolution."
+  },
+  "chart": {
+    "title": "IXC Price Confirmation and the 2025\u20132026 Causal Sequence",
+    "path": "processed/ixc_event_chart.svg",
+    "methodology": "IXC and SPY adjusted closes normalized to 100 on 2 January 2025; selected retained event markers only.",
+    "annotation_event_ids": [
+      "E0004",
+      "E0006",
+      "E0008",
+      "E0009",
+      "E0011",
+      "E0013",
+      "E0015"
+    ]
+  },
+  "key_event_ids": [
+    "E0001",
+    "E0002",
+    "E0003",
+    "E0004",
+    "E0005",
+    "E0006",
+    "E0007",
+    "E0008",
+    "E0009",
+    "E0010",
+    "E0011",
+    "E0012",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0016",
+    "E0017",
+    "E0018",
+    "E0019",
+    "E0020"
+  ],
+  "source_ids": [
+    "S0001",
+    "S0002",
+    "S0003",
+    "S0004",
+    "S0005",
+    "S0006",
+    "S0007",
+    "S0008",
+    "S0009",
+    "S0010",
+    "S0011",
+    "S0012",
+    "S0013",
+    "S0014",
+    "S0015",
+    "S0016",
+    "S0017",
+    "S0018",
+    "S0019",
+    "S0020"
+  ],
+  "limitations": [
+    "Current IXC holdings create survivorship/end-weight bias",
+    "IXC is concentrated in integrated majors",
+    "Satellite groups are expression diagnostics, not IXC constituents",
+    "Cross-section labels simplify mixed businesses",
+    "STEO after June 2026 is forecast",
+    "China stock proxy is incomplete",
+    "Crack proxy is not a realized margin"
+  ],
+  "expression_analysis": {
+    "title": "Expression Analysis: What Actually Drove the Move",
+    "intro": "The IXC move is best understood as several overlapping cycles. The tables use USD total-return proxies and fixed 2025/2026 windows; medians control for single-stock outliers.",
+    "artifacts": [
+      "processed/benchmark_performance.csv",
+      "processed/group_performance.csv",
+      "processed/company_rankings.csv",
+      "processed/ixc_composition_proxy.csv",
+      "processed/company_taxonomy.csv"
+    ]
+  }
+}

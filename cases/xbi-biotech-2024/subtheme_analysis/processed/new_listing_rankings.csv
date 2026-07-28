@@ -1,0 +1,14 @@
+ticker,name,therapeutic_area,maturity_bucket,identity_start,return_since_current_identity,max_drawdown_since_2024_or_listing,largest_up_day,current_weight_pct
+PVLA,Palvella Therapeutics Inc,Other / insufficiently classified,clinical-stage,2024-12-16,10.161730528653711,-0.6221064843559337,0.8859649316745535,0.578455
+INBX,Inhibrx Biosciences Inc,Pulmonary,clinical-stage,2024-05-29,5.796336142640388,-0.4071489106812171,1.02009871941315,0.336888
+GRAL,Grail Inc,Diagnostics / tools / discovery,tools / diagnostics / platform,2024-06-12,4.150805373082144,-0.6292434974628285,0.3392767213190575,0.988454
+ORKA,Oruka Therapeutics Inc,Immunology / inflammation,clinical-stage,2024-09-03,2.6058822332644,-0.7776320019447575,0.9005847286161341,1.409291
+MPLT,Maplight Therapeutics Inc,Neuroscience,clinical-stage,2025-10-27,0.9209377998432104,-0.3026674015028909,0.3126454325549186,0.173533
+CGON,Cg Oncology Inc,Oncology,clinical-stage,2024-01-25,0.913371166264979,-0.6747339859519178,0.2926305835549703,1.270808
+SION,Sionna Therapeutics Inc,Rare / genetic medicine,clinical-stage,2025-02-07,0.7624000549316405,-0.6936000061035157,0.3198757451246807,0.281986
+ZBIO,Zenas Biopharma Inc,Immunology / inflammation,clinical-stage,2024-09-13,0.7074380398046329,-0.7496106015605202,0.3308222903477065,0.413279
+DMRA,Damora Therapeutics Inc,Other / insufficiently classified,clinical-stage,2025-10-07,0.6277901758986277,-0.9003366973455101,3.8301886501447098,0.206082
+AVBP,Arrivent Biopharma Inc,Oncology,clinical-stage,2024-01-26,0.5770000457763671,-0.5425203831484817,0.126493598554596,0.273397
+JBIO,Jade Biosciences Inc,Other / insufficiently classified,clinical-stage,2025-05-02,0.5721155095265038,-0.9935540014211296,0.2479999542236328,0.297355
+BCAX,Bicara Therapeutics Inc,Oncology,clinical-stage,2024-09-13,0.1845365110201733,-0.6782415908260123,0.1844577148057733,0.300489
+BBOT,Bridgebio Oncology Therapeut,Oncology,clinical-stage,2024-02-09,-0.1442590160832173,-0.4814275219998016,0.1863084597606046,0.07008

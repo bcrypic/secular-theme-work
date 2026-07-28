@@ -1,0 +1,18 @@
+{
+  "fixed_cohorts": {
+    "full_cycle": 132,
+    "post_breakout": 143,
+    "new_listings_or_new_identity": 13
+  },
+  "benchmark_returns": {
+    "xbi_full_cycle": 0.697515112138178,
+    "xbi_post_breakout": 0.6819923439472952
+  },
+  "persistent_winners": 28,
+  "methodology": [
+    "Group rankings emphasize median return and breadth; means are retained to reveal right-tail skew.",
+    "A therapeutic group needs at least five comparable stocks to be labeled robust.",
+    "Current-company identity must exist by the window start; predecessor ticker history is excluded.",
+    "Returns are adjusted-price returns and do not reconstruct historical ETF membership or contribution."
+  ]
+}

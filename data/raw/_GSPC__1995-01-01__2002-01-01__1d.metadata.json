@@ -1,0 +1,13 @@
+{
+  "ticker": "^GSPC",
+  "requested_start": "1995-01-01",
+  "requested_end": "2002-01-01",
+  "interval": "1d",
+  "source": "yfinance",
+  "retrieved_at_utc": "2026-07-24T00:14:42.871433+00:00",
+  "actual_start": "1995-01-03",
+  "actual_end": "2001-12-31",
+  "row_count": 1763,
+  "return_price_column": "Adj Close",
+  "used_close_fallback": false
+}

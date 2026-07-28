@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-25T07:53:04.602627+00:00",
+  "datasets": [
+    {
+      "dataset_id": "D0001",
+      "name": "XBI and SPY adjusted-close history",
+      "provider": "Yahoo Finance via yfinance",
+      "source_url_or_path": "raw/download_manifest.json",
+      "retrieved_at": "2026-07-25T07:46:52.892283+00:00",
+      "raw_path": "raw/XBI.csv; raw/SPY.csv",
+      "processed_path": "processed/xbi_spy_adjusted_prices.csv; processed/xbi_spy_daily_returns.csv; processed/xbi_spy_normalized.csv",
+      "transformation": "Inner-align adjusted closes; calculate unfilled daily returns; normalize both series to 100 on 2 January 2024.",
+      "fields": [
+        "XBI adjusted close",
+        "SPY adjusted close",
+        "daily returns",
+        "normalized levels"
+      ],
+      "units": "USD and decimal return",
+      "frequency": "daily",
+      "currency": "USD",
+      "geography": "US listed",
+      "observation_start": "2022-01-03",
+      "observation_end": "2026-07-23",
+      "release_or_vintage": "2026-07-25T07:46:52.892283+00:00",
+      "checks": {
+        "missingness": "inner-aligned trading sessions",
+        "duplicates": 0,
+        "ranges": "positive finite adjusted closes",
+        "revisions": "provider may revise history",
+        "cross_check": "breakout rule and drawdown decomposition retained"
+      },
+      "limitations": [
+        "XBI is an equal-weighted ETF proxy, not the biotech industry itself.",
+        "Daily closes do not capture intraday event timing."
+      ]
+    },
+    {
+      "dataset_id": "D0002",
+      "name": "FDA novel drug approvals 2024-2025",
+      "provider": "U.S. Food and Drug Administration",
+      "source_url_or_path": "https://www.fda.gov/drugs/novel-drug-approvals-fda",
+      "retrieved_at": "2026-07-25T07:53:04.602627+00:00",
+      "raw_path": "external official pages",
+      "processed_path": "not transformed",
+      "transformation": "Published annual counts cited directly.",
+      "fields": [
+        "novel approval",
+        "approval date",
+        "indication"
+      ],
+      "units": "count",
+      "frequency": "annual",
+      "currency": "not applicable",
+      "geography": "United States",
+      "observation_start": "2024-01-01",
+      "observation_end": "2025-12-30",
+      "release_or_vintage": "2025-12-30",
+      "checks": {
+        "missingness": "provider managed",
+        "duplicates": "provider managed",
+        "ranges": "provider managed",
+        "revisions": "annual page may be updated",
+        "cross_check": "BIO/Norstella report"
+      },
+      "limitations": [
+        "CDER count excludes other FDA centers and does not measure commercial value."
+      ]
+    },
+    {
+      "dataset_id": "D0003",
+      "name": "US biotech venture rounds 2025",
+      "provider": "S&P Global Market Intelligence",
+      "source_url_or_path": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/3/us-biotech-rounds-of-funding-drop-to-lowest-in-5-years-99485197",
+      "retrieved_at": "2026-07-25T07:53:04.602627+00:00",
+      "raw_path": "external provider article",
+      "processed_path": "not transformed",
+      "transformation": "Published aggregates cited directly.",
+      "fields": [
+        "round count",
+        "disclosed value",
+        "year-over-year change"
+      ],
+      "units": "count, USD, percent",
+      "frequency": "annual",
+      "currency": "USD",
+      "geography": "United States",
+      "observation_start": "2025-01-01",
+      "observation_end": "2025-12-31",
+      "release_or_vintage": "2026-03-11",
+      "checks": {
+        "missingness": "provider managed",
+        "duplicates": "provider managed",
+        "ranges": "provider managed",
+        "revisions": "unknown",
+        "cross_check": "direction consistent with BIO discussion of continued suppression"
+      },
+      "limitations": [
+        "Proprietary provider definitions are not independently reproduced and disclosed value can omit undisclosed rounds."
+      ]
+    },
+    {
+      "dataset_id": "D0004",
+      "name": "Global biopharma funding and clinical-trial starts 2024",
+      "provider": "IQVIA Institute",
+      "source_url_or_path": "https://www.iqvia.com/newsroom/2025/04/stabilization-and-improvement-seen-in-multiple-key-biopharma",
+      "retrieved_at": "2026-07-25T07:53:04.602627+00:00",
+      "raw_path": "external provider report",
+      "processed_path": "not transformed",
+      "transformation": "Published aggregates cited directly.",
+      "fields": [
+        "biopharma funding",
+        "clinical-trial starts"
+      ],
+      "units": "USD and count",
+      "frequency": "annual",
+      "currency": "USD",
+      "geography": "global",
+      "observation_start": "2023-01-01",
+      "observation_end": "2024-12-31",
+      "release_or_vintage": "2025-04-24",
+      "checks": {
+        "missingness": "provider managed",
+        "duplicates": "provider managed",
+        "ranges": "provider managed",
+        "revisions": "unknown",
+        "cross_check": "direction consistent with FDA throughput and selective financing sources"
+      },
+      "limitations": [
+        "Global biopharma funding definitions differ from US venture-only and public-biotech financing datasets."
+      ]
+    },
+    {
+      "dataset_id": "D0005",
+      "name": "Biotech financing, revenue and M&A 2025",
+      "provider": "EY Biotech Beyond Borders 2026",
+      "source_url_or_path": "https://www.ey.com/en_us/newsroom/2026/06/ey-2026-biotech-beyond-borders-report-a-fundamentally-strong-biotech-industry-seeks-balance-amid-continued-uncertainty",
+      "retrieved_at": "2026-07-25T07:53:04.602627+00:00",
+      "raw_path": "external provider report",
+      "processed_path": "not transformed",
+      "transformation": "Published aggregates cited directly.",
+      "fields": [
+        "biotech financing",
+        "revenue",
+        "M&A value",
+        "VC stage mix"
+      ],
+      "units": "USD",
+      "frequency": "annual",
+      "currency": "USD",
+      "geography": "EY-defined public biotech universe",
+      "observation_start": "2025-01-01",
+      "observation_end": "2026-03-31",
+      "release_or_vintage": "2026-06-09",
+      "checks": {
+        "missingness": "provider managed",
+        "duplicates": "provider managed",
+        "ranges": "provider managed",
+        "revisions": "unknown",
+        "cross_check": "direction cross-checked against company transaction releases"
+      },
+      "limitations": [
+        "EY totals are not definitionally interchangeable with Dealogic, FT, IQVIA or S&P Global aggregates."
+      ]
+    }
+  ]
+}

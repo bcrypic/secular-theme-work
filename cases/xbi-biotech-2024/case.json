@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_id": "xbi-biotech-2024",
+  "title": "Biotech Since 2024: A Selective Innovation Cycle",
+  "case_type": "live",
+  "archetype": "selective clinical-innovation, strategic-scarcity and financing cycle",
+  "status": "active_selective_innovation_cycle",
+  "research_start": "2026-07-24",
+  "research_cutoff": "2026-07-25",
+  "boundary": {
+    "start": "2021-02-08",
+    "end": "2026-07-25",
+    "rationale": "The 2021 peak and 2023 trough establish the reset. Fundamental ignition began in 2024, but XBI did not confirm a durable anchor-price breakout until 22 August 2025."
+  },
+  "anchor": {
+    "symbol": "XBI",
+    "description": "State Street SPDR S&P Biotech ETF tracking a modified equal-weight biotechnology index",
+    "exposure": "Broad US-listed biotechnology exposure with a strong small- and mid-cap, clinical-stage tilt",
+    "gaps": "Not a pure measure of emerging biotech economics: quarterly rebalancing, changing constituents, acquired-company exits, mature profitable firms and cash-rich pre-revenue firms are mixed together; large pharmaceutical buyers and private biotechs are absent."
+  },
+  "benchmark": {
+    "symbol": "SPY",
+    "description": "SPDR S&P 500 ETF adjusted close"
+  },
+  "price_method": {
+    "confirmation_rule": "First session after the reset at a new 126-session XBI high with positive 20-session performance relative to SPY",
+    "response_windows": [
+      1,
+      10,
+      20
+    ],
+    "return_field": "Yahoo Finance adjusted close; first eligible US trading session"
+  },
+  "hypotheses": {
+    "structural_driver": "A $300 billion patent cliff, continued clinical productivity and limited internal pipeline replacement create strategic demand for differentiated external innovation.",
+    "bottleneck": "Validated human biology, regulatory throughput, manufacturing capacity and selective funding must bridge long development timelines and high cash burn.",
+    "monetization": "Positive human data must become approvals, product revenue, licensing, scarce capacity or M&A at values that exceed cumulative development and dilution.",
+    "reflexive_loop": "Clinical proof and premium acquisitions raise comparable values, attract selective capital and extend runways for the next evidence-rich cohort.",
+    "competing": "XBI's move may be largely falling-rate and small-cap beta, with M&A gains concentrated in a few de-risked assets.",
+    "failure_mode": "Funding remains narrow while policy compresses terminal pricing and clinical failures consume runway, causing dilution, program cuts and failed broadening."
+  },
+  "breakout": {
+    "catalyst_event_id": "E0017",
+    "confirmation_date": "2025-08-22"
+  },
+  "current_phase": "selective_validation_with_capital_bifurcation",
+  "confidence": "medium_high",
+  "continuation_question": "Will validated biology and scarce enabling capacity keep arriving fast enough that strategic buyers continue to pay up, while financing remains sufficient to carry the next evidence-rich cohort to proof?",
+  "open_questions": [
+    "Does public and private financing broaden beyond late-stage and mega-round assets?",
+    "Do acquired and newly approved products generate commercial returns that sustain buyer appetite?",
+    "Does FDA modernization improve actual review times without weakening safety confidence?",
+    "Do capacity bottlenecks remain monetizable without constraining launch volumes or inducing uneconomic overbuild?",
+    "How much of XBI's relative strength is falling-rate beta rather than biotechnology-specific evidence?"
+  ]
+}

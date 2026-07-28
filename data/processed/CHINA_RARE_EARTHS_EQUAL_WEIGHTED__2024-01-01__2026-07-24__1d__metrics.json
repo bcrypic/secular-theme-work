@@ -1,0 +1,109 @@
+{
+  "asset_name": "china_rare_earths_equal_weighted",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "name": "china_rare_earths_equal_weighted",
+    "construction": "daily_rebalanced_equal_weight_return_index",
+    "components": [
+      "MP",
+      "USAR",
+      "UAMY",
+      "NEO.TO",
+      "TMC"
+    ],
+    "requested_start": "2024-01-01",
+    "requested_end": "2026-07-24",
+    "interval": "1d",
+    "source": "yfinance",
+    "retrieved_at_utc": "2026-07-24T00:14:47.087404+00:00",
+    "actual_start": "2024-01-03",
+    "actual_end": "2026-07-23",
+    "row_count": 655,
+    "component_datasets": [
+      {
+        "status": "downloaded",
+        "csv_path": "/Users/brandon/Desktop/Vigil AI/case study/data/raw/MP__2024-01-01__2026-07-24__1d.csv",
+        "ticker": "MP",
+        "requested_start": "2024-01-01",
+        "requested_end": "2026-07-24",
+        "interval": "1d",
+        "source": "yfinance",
+        "retrieved_at_utc": "2026-07-24T00:14:44.955544+00:00",
+        "actual_start": "2024-01-02",
+        "actual_end": "2026-07-23",
+        "row_count": 641,
+        "return_price_column": "Adj Close",
+        "used_close_fallback": false
+      },
+      {
+        "status": "downloaded",
+        "csv_path": "/Users/brandon/Desktop/Vigil AI/case study/data/raw/USAR__2024-01-01__2026-07-24__1d.csv",
+        "ticker": "USAR",
+        "requested_start": "2024-01-01",
+        "requested_end": "2026-07-24",
+        "interval": "1d",
+        "source": "yfinance",
+        "retrieved_at_utc": "2026-07-24T00:14:45.398078+00:00",
+        "actual_start": "2024-01-02",
+        "actual_end": "2026-07-23",
+        "row_count": 641,
+        "return_price_column": "Adj Close",
+        "used_close_fallback": false
+      },
+      {
+        "status": "downloaded",
+        "csv_path": "/Users/brandon/Desktop/Vigil AI/case study/data/raw/UAMY__2024-01-01__2026-07-24__1d.csv",
+        "ticker": "UAMY",
+        "requested_start": "2024-01-01",
+        "requested_end": "2026-07-24",
+        "interval": "1d",
+        "source": "yfinance",
+        "retrieved_at_utc": "2026-07-24T00:14:45.896906+00:00",
+        "actual_start": "2024-01-02",
+        "actual_end": "2026-07-23",
+        "row_count": 641,
+        "return_price_column": "Adj Close",
+        "used_close_fallback": false
+      },
+      {
+        "status": "downloaded",
+        "csv_path": "/Users/brandon/Desktop/Vigil AI/case study/data/raw/NEO.TO__2024-01-01__2026-07-24__1d.csv",
+        "ticker": "NEO.TO",
+        "requested_start": "2024-01-01",
+        "requested_end": "2026-07-24",
+        "interval": "1d",
+        "source": "yfinance",
+        "retrieved_at_utc": "2026-07-24T00:14:46.338307+00:00",
+        "actual_start": "2024-01-02",
+        "actual_end": "2026-07-23",
+        "row_count": 644,
+        "return_price_column": "Adj Close",
+        "used_close_fallback": false
+      },
+      {
+        "status": "downloaded",
+        "csv_path": "/Users/brandon/Desktop/Vigil AI/case study/data/raw/TMC__2024-01-01__2026-07-24__1d.csv",
+        "ticker": "TMC",
+        "requested_start": "2024-01-01",
+        "requested_end": "2026-07-24",
+        "interval": "1d",
+        "source": "yfinance",
+        "retrieved_at_utc": "2026-07-24T00:14:47.076606+00:00",
+        "actual_start": "2024-01-02",
+        "actual_end": "2026-07-23",
+        "row_count": 641,
+        "return_price_column": "Adj Close",
+        "used_close_fallback": false
+      }
+    ]
+  },
+  "metrics": {
+    "observations": 655,
+    "total_return": 5.747831,
+    "annualized_return": 1.086866,
+    "annualized_volatility": 0.649141,
+    "sharpe_ratio": 1.674313,
+    "maximum_drawdown": -0.559646
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

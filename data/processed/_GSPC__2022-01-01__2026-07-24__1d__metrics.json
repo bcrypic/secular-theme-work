@@ -1,0 +1,26 @@
+{
+  "asset_name": "^GSPC",
+  "risk_free_rate": 0.0,
+  "source_metadata": {
+    "ticker": "^GSPC",
+    "requested_start": "2022-01-01",
+    "requested_end": "2026-07-24",
+    "interval": "1d",
+    "source": "yfinance",
+    "retrieved_at_utc": "2026-07-24T00:14:43.837162+00:00",
+    "actual_start": "2022-01-03",
+    "actual_end": "2026-07-23",
+    "row_count": 1142,
+    "return_price_column": "Adj Close",
+    "used_close_fallback": false
+  },
+  "metrics": {
+    "observations": 1142,
+    "total_return": 0.544503,
+    "annualized_return": 0.100768,
+    "annualized_volatility": 0.173662,
+    "sharpe_ratio": 0.58025,
+    "maximum_drawdown": -0.254251
+  },
+  "calculation": "daily adjusted-price returns; 252 trading days per year"
+}

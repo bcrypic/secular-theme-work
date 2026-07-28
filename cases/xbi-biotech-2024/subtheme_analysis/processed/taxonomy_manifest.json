@@ -1,0 +1,35 @@
+{
+  "companies": 152,
+  "included": 150,
+  "therapeutic_groups": [
+    "Diagnostics / tools / discovery",
+    "GI / renal",
+    "Hematology",
+    "Immunology / inflammation",
+    "Infectious disease / vaccines",
+    "Metabolic / cardiovascular / liver",
+    "Multi-therapeutic commercial",
+    "Neuroscience",
+    "Oncology",
+    "Ophthalmology",
+    "Other / insufficiently classified",
+    "Pulmonary",
+    "Rare / genetic medicine",
+    "Regenerative / cell therapy"
+  ],
+  "identity_overrides": {
+    "ORKA": "2024-09-03",
+    "PVLA": "2024-12-16",
+    "JBIO": "2025-05-02",
+    "DMRA": "2025-10-07"
+  },
+  "exclusions": {
+    "PURR": "Position is not a biotechnology operating company.",
+    "TRAX": "When-issued security lacks a stable operating-company history for the selected window."
+  },
+  "limitations": [
+    "Therapeutic area is a primary-exposure label, not a revenue-segment decomposition.",
+    "Maturity is a coarse current-state bucket; marketed-product companies can retain substantial clinical-stage risk.",
+    "Classification is point-in-time as of the research cutoff and should be refreshed after pipeline or corporate changes."
+  ]
+}

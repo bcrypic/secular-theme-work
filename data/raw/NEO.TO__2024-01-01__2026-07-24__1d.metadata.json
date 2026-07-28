@@ -1,0 +1,13 @@
+{
+  "ticker": "NEO.TO",
+  "requested_start": "2024-01-01",
+  "requested_end": "2026-07-24",
+  "interval": "1d",
+  "source": "yfinance",
+  "retrieved_at_utc": "2026-07-24T00:14:46.338307+00:00",
+  "actual_start": "2024-01-02",
+  "actual_end": "2026-07-23",
+  "row_count": 644,
+  "return_price_column": "Adj Close",
+  "used_close_fallback": false
+}

@@ -1,0 +1,30 @@
+{
+  "retrieved_at": "2026-07-25T07:53:05.046550+00:00",
+  "requested_start": "2022-01-01",
+  "requested_end_exclusive": "2026-07-26",
+  "files": [
+    {
+      "symbol": "XBI",
+      "path": "raw/XBI.csv",
+      "sha256": "f82ae96a19229432847bd5b02b7fcbcdc6254b4aebcf2b0c64e7280be7c82ab9",
+      "rows": 1143,
+      "first": "2022-01-03",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T07:53:05.046550+00:00"
+    },
+    {
+      "symbol": "SPY",
+      "path": "raw/SPY.csv",
+      "sha256": "b7c3e91fc5385c6475455ba22c9017f65e0a1cf7932a051fd59458645d0068fb",
+      "rows": 1143,
+      "first": "2022-01-03",
+      "last": "2026-07-24",
+      "retrieved_at": "2026-07-25T07:53:05.046550+00:00"
+    }
+  ],
+  "method": "Yahoo Finance adjusted close via yfinance",
+  "limitations": [
+    "XBI is an equal-weighted ETF proxy, not the biotech industry itself.",
+    "Daily closes do not capture intraday event timing."
+  ]
+}

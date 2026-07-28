@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-07-25",
+  "current_phase": "late_validation_with_forward_balance_warning",
+  "thesis_state": "cycle_not_resolved_but_forward_balance_is_the_key_warning",
+  "continuation_or_resolution_question": "Can capital discipline and infrastructure/conversion scarcity preserve acceptable cash returns if restored supply and softer China demand push the global oil balance into sustained builds?",
+  "validated_event_ids": [
+    "E0003",
+    "E0004",
+    "E0005",
+    "E0006",
+    "E0008",
+    "E0009",
+    "E0010"
+  ],
+  "warning_event_ids": [
+    "E0007",
+    "E0012",
+    "E0013"
+  ],
+  "contradictory_event_ids": [
+    "E0012",
+    "E0013"
+  ],
+  "what_is_fact": [
+    "Refiners delivered the strongest robust median total return",
+    "Midstream/LNG produced the best persistence and shallowest median drawdown",
+    "U.S. commercial crude stocks remain below the rolling five-year norm",
+    "WTI and Brent managed-money positioning is not crowded",
+    "EIA forecasts world inventory builds beginning in Q4 2026"
+  ],
+  "what_is_inference": [
+    "Refiner leadership indicates conversion capacity and product margins mattered as much as crude beta",
+    "Midstream/LNG is the cleaner durability expression because fee/distribution economics reduced drawdown",
+    "The next thesis test is realized inventory accumulation, not current spot tightness alone"
+  ],
+  "what_is_unproven": [
+    "Whether EIA's forecast builds will occur",
+    "Whether China demand will recover",
+    "Whether current cash-return discipline survives a lower-price environment"
+  ],
+  "next_validations": [
+    {
+      "condition": "Realized world/OECD stocks do not build at the projected pace",
+      "expected_date/release": "Q4 2026 monthly/quarterly releases",
+      "source": "EIA STEO and inventory statistics",
+      "interpretation": "Supports continued physical tightness."
+    },
+    {
+      "condition": "China crude imports and refinery runs recover together",
+      "expected_date/release": "Monthly",
+      "source": "GACC and China NBS",
+      "interpretation": "Higher-quality demand confirmation than stock draws caused by low runs."
+    },
+    {
+      "condition": "Refiner and midstream cash returns remain intact",
+      "expected_date/release": "Quarterly earnings",
+      "source": "Company filings",
+      "interpretation": "Validates the historically strongest equity expressions."
+    }
+  ],
+  "counter_conditions": [
+    {
+      "observable": "World net inventory change",
+      "threshold": "Several quarters of material builds",
+      "interpretation": "Confirms the projected oversupply regime."
+    },
+    {
+      "observable": "China runs and imports",
+      "threshold": "Persistent contraction in both",
+      "interpretation": "Removes the marginal-demand support."
+    },
+    {
+      "observable": "Sector distributions and buybacks",
+      "threshold": "Broad cuts among leaders",
+      "interpretation": "Shows lower physical economics are reaching equity monetization."
+    }
+  ],
+  "monitoring_calendar": [
+    "Weekly: EIA U.S. inventories and CFTC/ICE COT",
+    "Monthly: STEO, China imports/runs and rigs",
+    "Quarterly: capex, refining margins, distributions and buybacks"
+  ],
+  "precedent": {
+    "case": "The post-2020 cycle itself",
+    "broken_relationship": "Pure upstream torque stopped leading after the 2022 shock",
+    "live_analogue": "Current physical tightness may again coexist with a coming supply response",
+    "similarities": [
+      "Low inventories",
+      "High cash generation"
+    ],
+    "differences": [
+      "Forward builds",
+      "Weak China runs",
+      "Leadership already migrated to refining and midstream"
+    ]
+  },
+  "what_would_change_conclusion": "Observed multi-quarter inventory builds combined with weak China demand and broad cuts to sector cash returns would shift the case from late-cycle warning to secular resolution.",
+  "monitoring_card": {
+    "next_validation": [
+      "Q4 realized global/OECD stock changes",
+      "China imports plus refinery-run recovery",
+      "Refiner margins and utilization",
+      "Producer capex versus cash flow"
+    ],
+    "warnings": [
+      "Persistent builds",
+      "Rising rigs/capex without demand",
+      "Distribution/buyback cuts",
+      "COT longs rise while inventories also build"
+    ],
+    "break_conditions": [
+      "Several quarters of broad inventory builds",
+      "Cash returns cut across leaders",
+      "China runs/imports remain structurally weak"
+    ]
+  }
+}

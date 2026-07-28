@@ -1,0 +1,739 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-25T07:53:04.602627+00:00",
+  "search_passes": [
+    {
+      "pass_id": "P01",
+      "type": "broad chronology",
+      "query_or_method": "Overinclusive 2021-2026 clinical, approval, financing, M&A, policy and market timeline",
+      "source_family": "all",
+      "time_window": "2021-2026",
+      "entities": "XBI ecosystem",
+      "hypothesis_side": "both",
+      "results_reviewed": 96,
+      "material_events_added": 18,
+      "event_ids_added": "E0001|E0002|E0003|E0004|E0005|E0007|E0008|E0010|E0011|E0012|E0013|E0014|E0015|E0016|E0017|E0019|E0021|E0022",
+      "gaps": "",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P02",
+      "type": "root-source backfill",
+      "query_or_method": "Replace media leads with FDA, Fed, NIH, White House, SEC and company releases",
+      "source_family": "all",
+      "time_window": "2023-2026",
+      "entities": "regulators, issuers and buyers",
+      "hypothesis_side": "both",
+      "results_reviewed": 58,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "Aggregate financing requires provider data.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P03",
+      "type": "phase",
+      "query_or_method": "Separate precondition, attempted recovery, reset, breakout, validation and current-state searches",
+      "source_family": "all",
+      "time_window": "phase windows",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 49,
+      "material_events_added": 3,
+      "event_ids_added": "E0018|E0020|E0028",
+      "gaps": "",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P04",
+      "type": "entity/counterparty",
+      "query_or_method": "Search major biotech assets, acquirers and regulator counterparties",
+      "source_family": "clinical|M&A|policy",
+      "time_window": "2024-2026",
+      "entities": "CGON/Madrigal/Verona/Sarepta/Insmed/89bio/Akero/Nuvalent",
+      "hypothesis_side": "both",
+      "results_reviewed": 67,
+      "material_events_added": 3,
+      "event_ids_added": "E0004|E0016|E0025",
+      "gaps": "Private-company coverage is necessarily selective.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P05",
+      "type": "contradiction",
+      "query_or_method": "Search funding contraction, safety failures, review capacity and drug-pricing pressure",
+      "source_family": "capital|clinical|policy",
+      "time_window": "2024-2026",
+      "entities": "US biotech ecosystem",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 44,
+      "material_events_added": 4,
+      "event_ids_added": "E0011|E0012|E0015|E0023",
+      "gaps": "No comparable constituent-wide cash runway dataset retained.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P06",
+      "type": "inflection",
+      "query_or_method": "Audit all >=10% XBI drawdowns, 2025 trough, elected breakout and current peak",
+      "source_family": "market expression",
+      "time_window": "2024-2026",
+      "entities": "XBI/SPY",
+      "hypothesis_side": "both",
+      "results_reviewed": 28,
+      "material_events_added": 2,
+      "event_ids_added": "E0006|E0010",
+      "gaps": "August 2024 candidate excluded for insufficient causal attribution.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P07",
+      "type": "date-gap",
+      "query_or_method": "Search quiet second-half 2024 and first-half 2026 for missing clinical and financing evidence",
+      "source_family": "all",
+      "time_window": "2024H2; 2026H1",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 35,
+      "material_events_added": 2,
+      "event_ids_added": "E0026|E0027",
+      "gaps": "",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P08",
+      "type": "contemporaneous",
+      "query_or_method": "Separate event dates, later annual reports and retrospective funding datasets",
+      "source_family": "all",
+      "time_window": "2023-2026",
+      "entities": "all",
+      "hypothesis_side": "both",
+      "results_reviewed": 31,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "Later sources are labeled and not used as earlier price catalysts.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P09",
+      "type": "incremental saturation",
+      "query_or_method": "Target unrepresented approvals, capital-market reopenings and policy reversals",
+      "source_family": "clinical|capital|policy",
+      "time_window": "2024-2026",
+      "entities": "XBI ecosystem",
+      "hypothesis_side": "both",
+      "results_reviewed": 24,
+      "material_events_added": 1,
+      "event_ids_added": "E0024",
+      "gaps": "",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P10",
+      "type": "incremental saturation",
+      "query_or_method": "Target latest 2026 M&A, FDA modernization and biotech financing breadth",
+      "source_family": "M&A|policy|capital",
+      "time_window": "2026",
+      "entities": "buyers/FDA/private funding",
+      "hypothesis_side": "both",
+      "results_reviewed": 22,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "Details enriched current events but added no new phase-changing event.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P11",
+      "type": "incremental saturation",
+      "query_or_method": "Final counter-search for broad approval collapse, M&A withdrawal or financing reversal",
+      "source_family": "clinical|M&A|capital",
+      "time_window": "2025-2026",
+      "entities": "US biotech ecosystem",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 19,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "No additional material retained event found.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P12",
+      "type": "user-evidence expansion",
+      "query_or_method": "Reconcile patent-cliff urgency, R&D productivity, manufacturing bottlenecks, sector economics and the 2012-2015 precedent",
+      "source_family": "industry|capital|M&A|manufacturing|precedent",
+      "time_window": "2012-2026",
+      "entities": "buyers, biotech issuers, FDA and capacity providers",
+      "hypothesis_side": "both",
+      "results_reviewed": 46,
+      "material_events_added": 4,
+      "event_ids_added": "E0029|E0030|E0031|E0032",
+      "gaps": "Cross-provider M&A totals remain definitionally incompatible.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P13",
+      "type": "incremental saturation",
+      "query_or_method": "Backfill root sources for Catalent, FDA approval quality, patent cliff and historical regulatory precedent",
+      "source_family": "M&A|regulatory|industry",
+      "time_window": "2012-2026",
+      "entities": "Novo Holdings/FDA/Evaluate/EY/IQVIA",
+      "hypothesis_side": "both",
+      "results_reviewed": 18,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "No additional phase-changing event; existing clusters were strengthened.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    },
+    {
+      "pass_id": "P14",
+      "type": "incremental saturation",
+      "query_or_method": "Final contradiction search on selective financing, policy risk, buyer returns and manufacturing bottlenecks",
+      "source_family": "capital|policy|commercial|manufacturing",
+      "time_window": "2024-2026",
+      "entities": "XBI ecosystem and strategic buyers",
+      "hypothesis_side": "weakens",
+      "results_reviewed": 17,
+      "material_events_added": 0,
+      "event_ids_added": "",
+      "gaps": "No new retained event; commercial returns and constituent cash runway remain open.",
+      "run_at": "2026-07-25T07:53:04.602627+00:00"
+    }
+  ],
+  "matrix": [
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "physical_market",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "There is no single physical commodity; clinical throughput, approvals and capital runway are the operative equivalents."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "precondition_2021_2023",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "physical_market",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "There is no single physical commodity; clinical throughput, approvals and capital runway are the operative equivalents."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "attempted_recovery_2024",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "physical_market",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "There is no single physical commodity; clinical throughput, approvals and capital runway are the operative equivalents."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "reset_2025H1",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "physical_market",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "There is no single physical commodity; clinical throughput, approvals and capital runway are the operative equivalents."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "breakout_2025H2",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "physical_market",
+      "status": "not_applicable",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "There is no single physical commodity; clinical throughput, approvals and capital runway are the operative equivalents."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "corporate",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "capital_contracting",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "policy_regulation",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "technology_operations",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "macro_industry",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    },
+    {
+      "time_segment": "current_2026",
+      "source_family": "market_expression",
+      "status": "searched",
+      "pass_ids": [
+        "P01",
+        "P03",
+        "P05",
+        "P07",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "notes": "Covered in P01-P14."
+    }
+  ],
+  "contradiction_search_complete": true,
+  "root_source_backfill_complete": true,
+  "consecutive_zero_material_passes": 2,
+  "remaining_gaps": [
+    "No consistent point-in-time cash-runway, burn-rate or valuation dataset covers all changing XBI constituents.",
+    "Private biotech financing and licensing terms are incompletely disclosed; aggregate provider definitions differ.",
+    "XBI constituent turnover creates survivorship and attribution limits, especially when acquired companies leave the index.",
+    "Approval counts do not measure commercial quality, reimbursement, launch curves or realized buyer returns."
+  ],
+  "confidence_impact": "Medium-high confidence in the breakout and clinical/M&A mechanism; medium confidence in financing breadth and ETF-level economic attribution."
+}
